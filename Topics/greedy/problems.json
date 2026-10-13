@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:39:28.383Z",
+  "updatedAt": "2026-10-13T05:39:36.295Z",
   "problems": [
     {
       "frontendId": "55",
@@ -24,6 +24,26 @@
           "path": "0055-jump-game/0055-jump-game.py",
           "sha": "4acbb1ca2d0a45f5ca8fccf52963123ce057fb5d",
           "lastSyncedAt": "2026-10-13T05:35:15.772Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1974",
+      "title": "Minimum Time to Type Word Using Special Typewriter",
+      "slug": "minimum-time-to-type-word-using-special-typewriter",
+      "problemName": "1974-minimum-time-to-type-word-using-special-typewriter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/",
+      "folderPath": "1974-minimum-time-to-type-word-using-special-typewriter/",
+      "readmePath": "1974-minimum-time-to-type-word-using-special-typewriter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1974-minimum-time-to-type-word-using-special-typewriter.py",
+          "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.py",
+          "sha": "66e6cfaac1752da50abb733025308745cff5b6d4",
+          "lastSyncedAt": "2026-10-13T05:39:36.295Z"
         }
       ]
     },
