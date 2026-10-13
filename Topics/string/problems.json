@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:39:44.692Z",
+  "updatedAt": "2026-10-13T05:40:34.024Z",
   "problems": [
     {
       "frontendId": "58",
@@ -184,6 +184,26 @@
           "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.py",
           "sha": "ed8655dacd18e9a72640f9d38b624532ab57ba76",
           "lastSyncedAt": "2026-10-13T05:31:48.926Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1221",
+      "title": "Split a String in Balanced Strings",
+      "slug": "split-a-string-in-balanced-strings",
+      "problemName": "1221-split-a-string-in-balanced-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-a-string-in-balanced-strings/",
+      "folderPath": "1221-split-a-string-in-balanced-strings/",
+      "readmePath": "1221-split-a-string-in-balanced-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1221-split-a-string-in-balanced-strings.py",
+          "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.py",
+          "sha": "cf7e0a732a15a77431a13c1469d08c3603fbe96e",
+          "lastSyncedAt": "2026-10-13T05:40:34.024Z"
         }
       ]
     },
