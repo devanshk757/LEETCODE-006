@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-10-13T05:59:53.264Z",
+  "updatedAt": "2026-10-13T06:00:18.059Z",
   "problems": [
     {
       "frontendId": "215",
@@ -184,6 +184,26 @@
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.py",
           "sha": "2d8acfff7e9ce9e7654c1967b733d72fa5afdbc2",
           "lastSyncedAt": "2026-10-13T05:43:38.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3321",
+      "title": "Find X-Sum of All K-Long Subarrays II",
+      "slug": "find-x-sum-of-all-k-long-subarrays-ii",
+      "problemName": "3321-find-x-sum-of-all-k-long-subarrays-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-ii/",
+      "folderPath": "3321-find-x-sum-of-all-k-long-subarrays-ii/",
+      "readmePath": "3321-find-x-sum-of-all-k-long-subarrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3321-find-x-sum-of-all-k-long-subarrays-ii.cpp",
+          "path": "3321-find-x-sum-of-all-k-long-subarrays-ii/3321-find-x-sum-of-all-k-long-subarrays-ii.cpp",
+          "sha": "a639f435661e9c1a99a607587c9efcc95f415df4",
+          "lastSyncedAt": "2026-10-13T06:00:18.059Z"
         }
       ]
     },
