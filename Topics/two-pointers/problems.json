@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-10-13T06:03:13.581Z",
+  "updatedAt": "2026-10-13T06:03:56.729Z",
   "problems": [
     {
       "frontendId": "27",
@@ -183,7 +183,7 @@
           "filename": "0392-is-subsequence.py",
           "path": "0392-is-subsequence/0392-is-subsequence.py",
           "sha": "ba32d3d0932f9d3ae2604a43463d13c8fec1c0f9",
-          "lastSyncedAt": "2026-10-13T05:33:27.730Z"
+          "lastSyncedAt": "2026-10-13T06:03:56.729Z"
         }
       ]
     },
