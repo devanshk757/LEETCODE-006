@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T06:03:28.208Z",
+  "updatedAt": "2026-10-13T06:03:34.722Z",
   "problems": [
     {
       "frontendId": "53",
@@ -383,7 +383,7 @@
           "filename": "1668-maximum-repeating-substring.py",
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.py",
           "sha": "8cbbf0723d1a7a91089720d4b186a69bfe938610",
-          "lastSyncedAt": "2026-10-13T05:32:52.400Z"
+          "lastSyncedAt": "2026-10-13T06:03:34.722Z"
         }
       ]
     },
