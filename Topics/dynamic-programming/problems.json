@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T05:42:42.873Z",
+  "updatedAt": "2026-10-13T05:43:03.052Z",
   "problems": [
     {
       "frontendId": "55",
@@ -164,6 +164,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
           "sha": "540b8067c966bbf026cb0c093266815bac8ff69d",
           "lastSyncedAt": "2026-10-13T05:33:20.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0877-stone-game.py",
+          "path": "0877-stone-game/0877-stone-game.py",
+          "sha": "ef177d7ae2dc51eec94c7efb758510dca27cabe4",
+          "lastSyncedAt": "2026-10-13T05:43:03.052Z"
         }
       ]
     },
