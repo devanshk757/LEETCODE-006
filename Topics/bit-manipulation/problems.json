@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-10-13T05:55:41.479Z",
+  "updatedAt": "2026-10-13T05:59:18.766Z",
   "problems": [
     {
       "frontendId": "190",
@@ -64,6 +64,26 @@
           "path": "0338-counting-bits/0338-counting-bits.py",
           "sha": "e02391ba55fb56a34cd8664c9ed2786f5de5cc46",
           "lastSyncedAt": "2026-10-13T05:33:36.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1611",
+      "title": "Minimum One Bit Operations to Make Integers Zero",
+      "slug": "minimum-one-bit-operations-to-make-integers-zero",
+      "problemName": "1611-minimum-one-bit-operations-to-make-integers-zero",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/",
+      "folderPath": "1611-minimum-one-bit-operations-to-make-integers-zero/",
+      "readmePath": "1611-minimum-one-bit-operations-to-make-integers-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "path": "1611-minimum-one-bit-operations-to-make-integers-zero/1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "sha": "4faa1d6d1fd98adf257369be67468f866403acf4",
+          "lastSyncedAt": "2026-10-13T05:59:18.766Z"
         }
       ]
     },
