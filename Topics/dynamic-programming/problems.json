@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T05:59:18.766Z",
+  "updatedAt": "2026-10-13T06:00:29.628Z",
   "problems": [
     {
       "frontendId": "53",
@@ -384,6 +384,26 @@
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.py",
           "sha": "500b776fb982fc12344e012377a182bfc20f3705",
           "lastSyncedAt": "2026-10-13T05:38:11.300Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3147",
+      "title": "Taking Maximum Energy From the Mystic Dungeon",
+      "slug": "taking-maximum-energy-from-the-mystic-dungeon",
+      "problemName": "3147-taking-maximum-energy-from-the-mystic-dungeon",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/",
+      "folderPath": "3147-taking-maximum-energy-from-the-mystic-dungeon/",
+      "readmePath": "3147-taking-maximum-energy-from-the-mystic-dungeon/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3147-taking-maximum-energy-from-the-mystic-dungeon.cpp",
+          "path": "3147-taking-maximum-energy-from-the-mystic-dungeon/3147-taking-maximum-energy-from-the-mystic-dungeon.cpp",
+          "sha": "4576d6b8c1e81aa59ad97e52b2dd846364f502a6",
+          "lastSyncedAt": "2026-10-13T06:00:29.628Z"
         }
       ]
     },
