@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:58:15.268Z",
+  "updatedAt": "2026-10-13T05:58:36.774Z",
   "problems": [
     {
       "frontendId": "1",
@@ -484,6 +484,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.py",
           "sha": "89e806ccc78b40501313534bb494fd304812e9da",
           "lastSyncedAt": "2026-10-13T05:45:14.057Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "474",
+      "title": "Ones and Zeroes",
+      "slug": "ones-and-zeroes",
+      "problemName": "0474-ones-and-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ones-and-zeroes/",
+      "folderPath": "0474-ones-and-zeroes/",
+      "readmePath": "0474-ones-and-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0474-ones-and-zeroes.cpp",
+          "path": "0474-ones-and-zeroes/0474-ones-and-zeroes.cpp",
+          "sha": "965b650499c2467412dacca82fca0e632c361492",
+          "lastSyncedAt": "2026-10-13T05:58:36.774Z"
         }
       ]
     },
