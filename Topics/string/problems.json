@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:38:22.558Z",
+  "updatedAt": "2026-10-13T05:38:39.966Z",
   "problems": [
     {
       "frontendId": "58",
@@ -324,6 +324,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.py",
           "sha": "5ffec46a20849edf79ec2a22f3acd839e33eab07",
           "lastSyncedAt": "2026-10-13T05:38:22.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3216",
+      "title": "Lexicographically Smallest String After a Swap",
+      "slug": "lexicographically-smallest-string-after-a-swap",
+      "problemName": "3216-lexicographically-smallest-string-after-a-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-string-after-a-swap/",
+      "folderPath": "3216-lexicographically-smallest-string-after-a-swap/",
+      "readmePath": "3216-lexicographically-smallest-string-after-a-swap/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3216-lexicographically-smallest-string-after-a-swap.py",
+          "path": "3216-lexicographically-smallest-string-after-a-swap/3216-lexicographically-smallest-string-after-a-swap.py",
+          "sha": "e67e9b9f90b8ceb5af604bf50ccbe49c621571eb",
+          "lastSyncedAt": "2026-10-13T05:38:39.966Z"
         }
       ]
     }
