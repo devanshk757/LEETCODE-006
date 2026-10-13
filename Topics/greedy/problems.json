@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:40:25.041Z",
+  "updatedAt": "2026-10-13T05:40:34.024Z",
   "problems": [
     {
       "frontendId": "55",
@@ -24,6 +24,26 @@
           "path": "0055-jump-game/0055-jump-game.py",
           "sha": "4acbb1ca2d0a45f5ca8fccf52963123ce057fb5d",
           "lastSyncedAt": "2026-10-13T05:35:15.772Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1221",
+      "title": "Split a String in Balanced Strings",
+      "slug": "split-a-string-in-balanced-strings",
+      "problemName": "1221-split-a-string-in-balanced-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-a-string-in-balanced-strings/",
+      "folderPath": "1221-split-a-string-in-balanced-strings/",
+      "readmePath": "1221-split-a-string-in-balanced-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1221-split-a-string-in-balanced-strings.py",
+          "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.py",
+          "sha": "cf7e0a732a15a77431a13c1469d08c3603fbe96e",
+          "lastSyncedAt": "2026-10-13T05:40:34.024Z"
         }
       ]
     },
