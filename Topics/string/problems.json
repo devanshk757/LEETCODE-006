@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:44:45.458Z",
+  "updatedAt": "2026-10-13T05:45:29.295Z",
   "problems": [
     {
       "frontendId": "58",
@@ -84,6 +84,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.py",
           "sha": "ba32d3d0932f9d3ae2604a43463d13c8fec1c0f9",
           "lastSyncedAt": "2026-10-13T05:33:27.730Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0409-longest-palindrome.py",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.py",
+          "sha": "74792f0467f84171f048dfc943fef834e5f2b254",
+          "lastSyncedAt": "2026-10-13T05:45:29.295Z"
         }
       ]
     },
