@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "shell",
+    "name": "Shell",
+    "tagId": "61044"
+  },
+  "updatedAt": "2026-10-13T05:42:02.133Z",
+  "problems": [
+    {
+      "frontendId": "195",
+      "title": "Tenth Line",
+      "slug": "tenth-line",
+      "problemName": "0195-tenth-line",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/tenth-line/",
+      "folderPath": "0195-tenth-line/",
+      "readmePath": "0195-tenth-line/README.md",
+      "solutions": [
+        {
+          "language": "Bash",
+          "extension": ".sh",
+          "filename": "0195-tenth-line.sh",
+          "path": "0195-tenth-line/0195-tenth-line.sh",
+          "sha": "a0436eb9357741eedf0d3a84aece17deddc2c794",
+          "lastSyncedAt": "2026-10-13T05:42:02.133Z"
+        }
+      ]
+    }
+  ]
+}
