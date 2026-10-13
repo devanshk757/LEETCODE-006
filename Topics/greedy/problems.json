@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:44:21.700Z",
+  "updatedAt": "2026-10-13T05:44:33.286Z",
   "problems": [
     {
       "frontendId": "55",
@@ -784,6 +784,26 @@
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.py",
           "sha": "dff6ae835097407e6bcac6ec00be24a9bb64ac57",
           "lastSyncedAt": "2026-10-13T05:42:22.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3402",
+      "title": "Minimum Operations to Make Columns Strictly Increasing",
+      "slug": "minimum-operations-to-make-columns-strictly-increasing",
+      "problemName": "3402-minimum-operations-to-make-columns-strictly-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-columns-strictly-increasing/",
+      "folderPath": "3402-minimum-operations-to-make-columns-strictly-increasing/",
+      "readmePath": "3402-minimum-operations-to-make-columns-strictly-increasing/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3402-minimum-operations-to-make-columns-strictly-increasing.py",
+          "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.py",
+          "sha": "0874aa6cebeabe224a1476dbb32aa5136c0fcfec",
+          "lastSyncedAt": "2026-10-13T05:44:33.286Z"
         }
       ]
     },
