@@ -5,8 +5,28 @@
     "name": "Minimax",
     "tagId": "35"
   },
-  "updatedAt": "2026-10-13T05:42:42.873Z",
+  "updatedAt": "2026-10-13T05:43:03.052Z",
   "problems": [
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0877-stone-game.py",
+          "path": "0877-stone-game/0877-stone-game.py",
+          "sha": "ef177d7ae2dc51eec94c7efb758510dca27cabe4",
+          "lastSyncedAt": "2026-10-13T05:43:03.052Z"
+        }
+      ]
+    },
     {
       "frontendId": "1406",
       "title": "Stone Game III",
