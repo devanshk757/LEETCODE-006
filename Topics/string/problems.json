@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:32:52.400Z",
+  "updatedAt": "2026-10-13T05:33:27.730Z",
   "problems": [
     {
       "frontendId": "58",
@@ -64,6 +64,26 @@
           "path": "0344-reverse-string/0344-reverse-string.py",
           "sha": "6353b118edee7fc3dc779364a66a210a25b5643e",
           "lastSyncedAt": "2026-10-13T05:32:00.993Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0392-is-subsequence.py",
+          "path": "0392-is-subsequence/0392-is-subsequence.py",
+          "sha": "ba32d3d0932f9d3ae2604a43463d13c8fec1c0f9",
+          "lastSyncedAt": "2026-10-13T05:33:27.730Z"
         }
       ]
     },
