@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-10-13T05:34:35.629Z",
+  "updatedAt": "2026-10-13T05:41:31.906Z",
   "problems": [
     {
       "frontendId": "125",
@@ -104,6 +104,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.py",
           "sha": "ba32d3d0932f9d3ae2604a43463d13c8fec1c0f9",
           "lastSyncedAt": "2026-10-13T05:33:27.730Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "0942-di-string-match/",
+      "readmePath": "0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0942-di-string-match.py",
+          "path": "0942-di-string-match/0942-di-string-match.py",
+          "sha": "af1c2b80614769ddc67720ce624c1f1c87f47add",
+          "lastSyncedAt": "2026-10-13T05:41:31.906Z"
         }
       ]
     },
