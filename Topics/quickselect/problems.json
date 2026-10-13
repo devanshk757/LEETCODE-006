@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "quickselect",
+    "name": "Quickselect",
+    "tagId": "61069"
+  },
+  "updatedAt": "2026-10-13T05:45:56.219Z",
+  "problems": [
+    {
+      "frontendId": "3759",
+      "title": "Count Elements With at Least K Greater Values",
+      "slug": "count-elements-with-at-least-k-greater-values",
+      "problemName": "3759-count-elements-with-at-least-k-greater-values",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/",
+      "folderPath": "3759-count-elements-with-at-least-k-greater-values/",
+      "readmePath": "3759-count-elements-with-at-least-k-greater-values/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3759-count-elements-with-at-least-k-greater-values.py",
+          "path": "3759-count-elements-with-at-least-k-greater-values/3759-count-elements-with-at-least-k-greater-values.py",
+          "sha": "3357f5b1cc63a020d2917b0553a451c7d0763030",
+          "lastSyncedAt": "2026-10-13T05:45:56.219Z"
+        }
+      ]
+    }
+  ]
+}
