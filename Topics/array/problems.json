@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:39:14.521Z",
+  "updatedAt": "2026-10-13T05:39:54.625Z",
   "problems": [
     {
       "frontendId": "55",
@@ -224,6 +224,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.cpp",
           "sha": "9d08ae692131c3b63dcb55416068b535aa6de73a",
           "lastSyncedAt": "2026-10-13T05:35:27.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1827",
+      "title": "Minimum Operations to Make the Array Increasing",
+      "slug": "minimum-operations-to-make-the-array-increasing",
+      "problemName": "1827-minimum-operations-to-make-the-array-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/",
+      "folderPath": "1827-minimum-operations-to-make-the-array-increasing/",
+      "readmePath": "1827-minimum-operations-to-make-the-array-increasing/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1827-minimum-operations-to-make-the-array-increasing.py",
+          "path": "1827-minimum-operations-to-make-the-array-increasing/1827-minimum-operations-to-make-the-array-increasing.py",
+          "sha": "0c085b16129c5a9bc71a1c5e65ec0d4048b5b448",
+          "lastSyncedAt": "2026-10-13T05:39:54.625Z"
         }
       ]
     },
