@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-10-13T05:59:35.446Z",
+  "updatedAt": "2026-10-13T06:00:29.628Z",
   "problems": [
     {
       "frontendId": "1480",
@@ -104,6 +104,26 @@
           "path": "2536-increment-submatrices-by-one/2536-increment-submatrices-by-one.cpp",
           "sha": "ff8d53fa0f39ae763d8bc3e91cbfece87853d7fc",
           "lastSyncedAt": "2026-10-13T05:57:53.663Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3147",
+      "title": "Taking Maximum Energy From the Mystic Dungeon",
+      "slug": "taking-maximum-energy-from-the-mystic-dungeon",
+      "problemName": "3147-taking-maximum-energy-from-the-mystic-dungeon",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/",
+      "folderPath": "3147-taking-maximum-energy-from-the-mystic-dungeon/",
+      "readmePath": "3147-taking-maximum-energy-from-the-mystic-dungeon/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3147-taking-maximum-energy-from-the-mystic-dungeon.cpp",
+          "path": "3147-taking-maximum-energy-from-the-mystic-dungeon/3147-taking-maximum-energy-from-the-mystic-dungeon.cpp",
+          "sha": "4576d6b8c1e81aa59ad97e52b2dd846364f502a6",
+          "lastSyncedAt": "2026-10-13T06:00:29.628Z"
         }
       ]
     },
