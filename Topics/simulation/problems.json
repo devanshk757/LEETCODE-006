@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-10-13T05:46:50.694Z",
+  "updatedAt": "2026-10-13T05:59:09.748Z",
   "problems": [
     {
       "frontendId": "657",
@@ -44,6 +44,26 @@
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "538c115e3bcfe1c0546aa679d5a1705b5aa12279",
           "lastSyncedAt": "2026-10-13T05:32:12.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2169",
+      "title": "Count Operations to Obtain Zero",
+      "slug": "count-operations-to-obtain-zero",
+      "problemName": "2169-count-operations-to-obtain-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-operations-to-obtain-zero/",
+      "folderPath": "2169-count-operations-to-obtain-zero/",
+      "readmePath": "2169-count-operations-to-obtain-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2169-count-operations-to-obtain-zero.cpp",
+          "path": "2169-count-operations-to-obtain-zero/2169-count-operations-to-obtain-zero.cpp",
+          "sha": "ebe6a0a20a05ff28724976826cc661a65c275078",
+          "lastSyncedAt": "2026-10-13T05:59:09.748Z"
         }
       ]
     },
