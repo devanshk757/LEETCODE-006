@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:40:34.024Z",
+  "updatedAt": "2026-10-13T05:41:31.906Z",
   "problems": [
     {
       "frontendId": "58",
@@ -144,6 +144,26 @@
           "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.py",
           "sha": "8c569d5dbe83ca3fdf98a704323830d233bcb55a",
           "lastSyncedAt": "2026-10-13T05:35:53.157Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "0942-di-string-match/",
+      "readmePath": "0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0942-di-string-match.py",
+          "path": "0942-di-string-match/0942-di-string-match.py",
+          "sha": "af1c2b80614769ddc67720ce624c1f1c87f47add",
+          "lastSyncedAt": "2026-10-13T05:41:31.906Z"
         }
       ]
     },
