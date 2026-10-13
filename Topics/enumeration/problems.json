@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-10-13T05:36:34.851Z",
+  "updatedAt": "2026-10-13T05:39:14.521Z",
   "problems": [
     {
       "frontendId": "2259",
@@ -24,6 +24,26 @@
           "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.py",
           "sha": "75a1efed702ceab757c337a6b1d7a7e466b1810f",
           "lastSyncedAt": "2026-10-13T05:36:34.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3745",
+      "title": "Maximize Expression of Three Elements",
+      "slug": "maximize-expression-of-three-elements",
+      "problemName": "3745-maximize-expression-of-three-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-expression-of-three-elements/",
+      "folderPath": "3745-maximize-expression-of-three-elements/",
+      "readmePath": "3745-maximize-expression-of-three-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3745-maximize-expression-of-three-elements.py",
+          "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.py",
+          "sha": "115f7fe8b766893094be24b3974d5e23da758554",
+          "lastSyncedAt": "2026-10-13T05:39:14.521Z"
         }
       ]
     },
