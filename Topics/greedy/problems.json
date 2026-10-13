@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:52:14.929Z",
+  "updatedAt": "2026-10-13T05:58:03.909Z",
   "problems": [
     {
       "frontendId": "55",
@@ -904,6 +904,26 @@
           "path": "3216-lexicographically-smallest-string-after-a-swap/3216-lexicographically-smallest-string-after-a-swap.py",
           "sha": "e67e9b9f90b8ceb5af604bf50ccbe49c621571eb",
           "lastSyncedAt": "2026-10-13T05:38:39.966Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3228",
+      "title": "Maximum Number of Operations to Move Ones to the End",
+      "slug": "maximum-number-of-operations-to-move-ones-to-the-end",
+      "problemName": "3228-maximum-number-of-operations-to-move-ones-to-the-end",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/",
+      "folderPath": "3228-maximum-number-of-operations-to-move-ones-to-the-end/",
+      "readmePath": "3228-maximum-number-of-operations-to-move-ones-to-the-end/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3228-maximum-number-of-operations-to-move-ones-to-the-end.cpp",
+          "path": "3228-maximum-number-of-operations-to-move-ones-to-the-end/3228-maximum-number-of-operations-to-move-ones-to-the-end.cpp",
+          "sha": "652f4de1cd0d9fd3f6ec14c9adb6d3fbc27dbfb1",
+          "lastSyncedAt": "2026-10-13T05:58:03.909Z"
         }
       ]
     },
