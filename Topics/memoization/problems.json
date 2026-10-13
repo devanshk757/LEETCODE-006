@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "memoization",
+    "name": "Memoization",
+    "tagId": "33"
+  },
+  "updatedAt": "2026-10-13T05:29:42.846Z",
+  "problems": [
+    {
+      "frontendId": "1137",
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "problemName": "1137-n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "folderPath": "1137-n-th-tribonacci-number/",
+      "readmePath": "1137-n-th-tribonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1137-n-th-tribonacci-number.py",
+          "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.py",
+          "sha": "121bc005ea73abf635a4856a35fb5587032f0f83",
+          "lastSyncedAt": "2026-10-13T05:29:42.846Z"
+        }
+      ]
+    }
+  ]
+}
