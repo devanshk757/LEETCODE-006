@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:34:00.930Z",
+  "updatedAt": "2026-10-13T05:34:35.629Z",
   "problems": [
     {
       "frontendId": "118",
@@ -84,6 +84,26 @@
           "path": "0189-rotate-array/0189-rotate-array.py",
           "sha": "bde5bead5bb9e705fa6c6a7bd75719e0240865e2",
           "lastSyncedAt": "2026-10-13T05:32:21.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0349-intersection-of-two-arrays.cpp",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
+          "sha": "1d6bb32e6d22fa77a65c4c48c9f31abd1de0d733",
+          "lastSyncedAt": "2026-10-13T05:34:35.629Z"
         }
       ]
     },
