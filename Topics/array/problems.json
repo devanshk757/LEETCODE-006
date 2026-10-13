@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:37:46.970Z",
+  "updatedAt": "2026-10-13T05:37:54.090Z",
   "problems": [
     {
       "frontendId": "55",
@@ -364,6 +364,26 @@
           "path": "2656-maximum-sum-with-exactly-k-elements/2656-maximum-sum-with-exactly-k-elements.py",
           "sha": "f75170e4809c6e1a1dfa8ad2008200eacdf41c7c",
           "lastSyncedAt": "2026-10-13T05:37:46.970Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2706",
+      "title": "Buy Two Chocolates",
+      "slug": "buy-two-chocolates",
+      "problemName": "2706-buy-two-chocolates",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/buy-two-chocolates/",
+      "folderPath": "2706-buy-two-chocolates/",
+      "readmePath": "2706-buy-two-chocolates/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2706-buy-two-chocolates.py",
+          "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.py",
+          "sha": "5f86f26cd91bcaea79544f4b5681647448dcc314",
+          "lastSyncedAt": "2026-10-13T05:37:54.090Z"
         }
       ]
     }
