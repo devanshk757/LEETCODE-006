@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:44:07.076Z",
+  "updatedAt": "2026-10-13T05:44:21.700Z",
   "problems": [
     {
       "frontendId": "55",
@@ -624,6 +624,26 @@
           "path": "2656-maximum-sum-with-exactly-k-elements/2656-maximum-sum-with-exactly-k-elements.py",
           "sha": "f75170e4809c6e1a1dfa8ad2008200eacdf41c7c",
           "lastSyncedAt": "2026-10-13T05:37:46.970Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2697",
+      "title": "Lexicographically Smallest Palindrome",
+      "slug": "lexicographically-smallest-palindrome",
+      "problemName": "2697-lexicographically-smallest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-palindrome/",
+      "folderPath": "2697-lexicographically-smallest-palindrome/",
+      "readmePath": "2697-lexicographically-smallest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2697-lexicographically-smallest-palindrome.py",
+          "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.py",
+          "sha": "24df90760765c6d3c14e47b2c0d41a1bebf230bb",
+          "lastSyncedAt": "2026-10-13T05:44:21.700Z"
         }
       ]
     },
