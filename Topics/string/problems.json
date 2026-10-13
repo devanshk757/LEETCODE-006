@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:57:38.206Z",
+  "updatedAt": "2026-10-13T05:57:45.576Z",
   "problems": [
     {
       "frontendId": "28",
@@ -624,6 +624,26 @@
           "path": "3216-lexicographically-smallest-string-after-a-swap/3216-lexicographically-smallest-string-after-a-swap.py",
           "sha": "e67e9b9f90b8ceb5af604bf50ccbe49c621571eb",
           "lastSyncedAt": "2026-10-13T05:38:39.966Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3234",
+      "title": "Count the Number of Substrings With Dominant Ones",
+      "slug": "count-the-number-of-substrings-with-dominant-ones",
+      "problemName": "3234-count-the-number-of-substrings-with-dominant-ones",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones/",
+      "folderPath": "3234-count-the-number-of-substrings-with-dominant-ones/",
+      "readmePath": "3234-count-the-number-of-substrings-with-dominant-ones/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3234-count-the-number-of-substrings-with-dominant-ones.cpp",
+          "path": "3234-count-the-number-of-substrings-with-dominant-ones/3234-count-the-number-of-substrings-with-dominant-ones.cpp",
+          "sha": "8bf715aa1ba66f034cb98edc7a8b3109c75593a0",
+          "lastSyncedAt": "2026-10-13T05:57:45.576Z"
         }
       ]
     },
