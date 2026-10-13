@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bucket-sort",
+    "name": "Bucket Sort",
+    "tagId": "61060"
+  },
+  "updatedAt": "2026-10-13T05:49:27.069Z",
+  "problems": [
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0912-sort-an-array.py",
+          "path": "0912-sort-an-array/0912-sort-an-array.py",
+          "sha": "6787043a579b2964c66e7fd880b716860ba3381c",
+          "lastSyncedAt": "2026-10-13T05:49:27.069Z"
+        }
+      ]
+    }
+  ]
+}
