@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:45:02.056Z",
+  "updatedAt": "2026-10-13T05:45:14.057Z",
   "problems": [
     {
       "frontendId": "217",
@@ -44,6 +44,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "1d6bb32e6d22fa77a65c4c48c9f31abd1de0d733",
           "lastSyncedAt": "2026-10-13T05:34:35.629Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "89e806ccc78b40501313534bb494fd304812e9da",
+          "lastSyncedAt": "2026-10-13T05:45:14.057Z"
         }
       ]
     },
