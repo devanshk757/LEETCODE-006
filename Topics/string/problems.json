@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:44:21.700Z",
+  "updatedAt": "2026-10-13T05:44:45.458Z",
   "problems": [
     {
       "frontendId": "58",
@@ -264,6 +264,26 @@
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.py",
           "sha": "8cbbf0723d1a7a91089720d4b186a69bfe938610",
           "lastSyncedAt": "2026-10-13T05:32:52.400Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1736",
+      "title": "Latest Time by Replacing Hidden Digits",
+      "slug": "latest-time-by-replacing-hidden-digits",
+      "problemName": "1736-latest-time-by-replacing-hidden-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/latest-time-by-replacing-hidden-digits/",
+      "folderPath": "1736-latest-time-by-replacing-hidden-digits/",
+      "readmePath": "1736-latest-time-by-replacing-hidden-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1736-latest-time-by-replacing-hidden-digits.py",
+          "path": "1736-latest-time-by-replacing-hidden-digits/1736-latest-time-by-replacing-hidden-digits.py",
+          "sha": "ac53506cd42c7f0f943dbd45001cd8e3392e8031",
+          "lastSyncedAt": "2026-10-13T05:44:45.458Z"
         }
       ]
     },
