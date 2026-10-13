@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:36:50.803Z",
+  "updatedAt": "2026-10-13T05:37:02.749Z",
   "problems": [
     {
       "frontendId": "217",
@@ -104,6 +104,26 @@
           "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.py",
           "sha": "a42226dd19d968d3a583c7fc3c307e51fc06ac7b",
           "lastSyncedAt": "2026-10-13T05:36:50.803Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2389",
+      "title": "Longest Subsequence With Limited Sum",
+      "slug": "longest-subsequence-with-limited-sum",
+      "problemName": "2389-longest-subsequence-with-limited-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/",
+      "folderPath": "2389-longest-subsequence-with-limited-sum/",
+      "readmePath": "2389-longest-subsequence-with-limited-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2389-longest-subsequence-with-limited-sum.py",
+          "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.py",
+          "sha": "0a1ebe935bb03e9ad17a6ba95a254f31595b84b2",
+          "lastSyncedAt": "2026-10-13T05:37:02.749Z"
         }
       ]
     }
