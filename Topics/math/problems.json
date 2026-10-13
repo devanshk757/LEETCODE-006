@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T06:00:56.159Z",
+  "updatedAt": "2026-10-13T06:01:11.813Z",
   "problems": [
     {
       "frontendId": "9",
@@ -44,6 +44,26 @@
           "path": "0066-plus-one/0066-plus-one.py",
           "sha": "93758a3a92242fd9bcb79e429753b4ebd630bde1",
           "lastSyncedAt": "2026-10-13T05:56:42.827Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0067-add-binary.cpp",
+          "path": "0067-add-binary/0067-add-binary.cpp",
+          "sha": "8b700fccd4aaf60e46a54164d9a1d5394cc69dc0",
+          "lastSyncedAt": "2026-10-13T06:01:11.813Z"
         }
       ]
     },
