@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-13T05:55:19.248Z",
+  "updatedAt": "2026-10-13T05:55:33.888Z",
   "problems": [
     {
       "frontendId": "53",
@@ -104,6 +104,26 @@
           "path": "0148-sort-list/0148-sort-list.py",
           "sha": "788759cf150307bc9dbb0a8c48214b774db2d2e9",
           "lastSyncedAt": "2026-10-13T05:53:16.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0191-number-of-1-bits.py",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.py",
+          "sha": "06b6520581b7fffd7a7cf70185314b01c29962d9",
+          "lastSyncedAt": "2026-10-13T05:55:33.888Z"
         }
       ]
     },
