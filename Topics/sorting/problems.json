@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:55:49.248Z",
+  "updatedAt": "2026-10-13T05:56:20.488Z",
   "problems": [
     {
       "frontendId": "148",
@@ -604,6 +604,26 @@
           "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.py",
           "sha": "655724b7dc5d0a2b136744855d3dd81e3739e21c",
           "lastSyncedAt": "2026-10-13T05:39:03.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3731-find-missing-elements.py",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.py",
+          "sha": "51132629d27527f49a61cb7ccdf7181ee4aaac6b",
+          "lastSyncedAt": "2026-10-13T05:56:20.488Z"
         }
       ]
     },
