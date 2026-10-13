@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:58:15.268Z",
+  "updatedAt": "2026-10-13T05:59:09.748Z",
   "problems": [
     {
       "frontendId": "9",
@@ -384,6 +384,26 @@
           "path": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/2160-minimum-sum-of-four-digit-number-after-splitting-digits.py",
           "sha": "4770111507cac45ae3c25e4b53f459ddb5ebb430",
           "lastSyncedAt": "2026-10-13T05:43:55.792Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2169",
+      "title": "Count Operations to Obtain Zero",
+      "slug": "count-operations-to-obtain-zero",
+      "problemName": "2169-count-operations-to-obtain-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-operations-to-obtain-zero/",
+      "folderPath": "2169-count-operations-to-obtain-zero/",
+      "readmePath": "2169-count-operations-to-obtain-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2169-count-operations-to-obtain-zero.cpp",
+          "path": "2169-count-operations-to-obtain-zero/2169-count-operations-to-obtain-zero.cpp",
+          "sha": "ebe6a0a20a05ff28724976826cc661a65c275078",
+          "lastSyncedAt": "2026-10-13T05:59:09.748Z"
         }
       ]
     },
