@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:29:25.736Z",
+  "updatedAt": "2026-10-13T05:29:34.246Z",
   "problems": [
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0189-rotate-array.py",
+          "path": "0189-rotate-array/0189-rotate-array.py",
+          "sha": "bde5bead5bb9e705fa6c6a7bd75719e0240865e2",
+          "lastSyncedAt": "2026-10-13T05:29:34.246Z"
+        }
+      ]
+    },
     {
       "frontendId": "2149",
       "title": "Rearrange Array Elements by Sign",
