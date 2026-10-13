@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:42:22.395Z",
+  "updatedAt": "2026-10-13T05:44:21.700Z",
   "problems": [
     {
       "frontendId": "58",
@@ -364,6 +364,26 @@
           "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.py",
           "sha": "75a1efed702ceab757c337a6b1d7a7e466b1810f",
           "lastSyncedAt": "2026-10-13T05:36:34.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2697",
+      "title": "Lexicographically Smallest Palindrome",
+      "slug": "lexicographically-smallest-palindrome",
+      "problemName": "2697-lexicographically-smallest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-palindrome/",
+      "folderPath": "2697-lexicographically-smallest-palindrome/",
+      "readmePath": "2697-lexicographically-smallest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2697-lexicographically-smallest-palindrome.py",
+          "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.py",
+          "sha": "24df90760765c6d3c14e47b2c0d41a1bebf230bb",
+          "lastSyncedAt": "2026-10-13T05:44:21.700Z"
         }
       ]
     },
