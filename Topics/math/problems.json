@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:43:03.052Z",
+  "updatedAt": "2026-10-13T05:43:55.792Z",
   "problems": [
     {
       "frontendId": "9",
@@ -264,6 +264,26 @@
           "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.py",
           "sha": "5b3b51fde6ca548adf246e0f7bd1cd5608850283",
           "lastSyncedAt": "2026-10-13T05:39:44.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2160",
+      "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+      "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+      "problemName": "2160-minimum-sum-of-four-digit-number-after-splitting-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "folderPath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "readmePath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2160-minimum-sum-of-four-digit-number-after-splitting-digits.py",
+          "path": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/2160-minimum-sum-of-four-digit-number-after-splitting-digits.py",
+          "sha": "4770111507cac45ae3c25e4b53f459ddb5ebb430",
+          "lastSyncedAt": "2026-10-13T05:43:55.792Z"
         }
       ]
     },
