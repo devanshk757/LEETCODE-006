@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:37:02.749Z",
+  "updatedAt": "2026-10-13T05:37:15.695Z",
   "problems": [
     {
       "frontendId": "55",
@@ -184,6 +184,26 @@
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.py",
           "sha": "0a1ebe935bb03e9ad17a6ba95a254f31595b84b2",
           "lastSyncedAt": "2026-10-13T05:37:02.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2566",
+      "title": "Maximum Difference by Remapping a Digit",
+      "slug": "maximum-difference-by-remapping-a-digit",
+      "problemName": "2566-maximum-difference-by-remapping-a-digit",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-difference-by-remapping-a-digit/",
+      "folderPath": "2566-maximum-difference-by-remapping-a-digit/",
+      "readmePath": "2566-maximum-difference-by-remapping-a-digit/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2566-maximum-difference-by-remapping-a-digit.py",
+          "path": "2566-maximum-difference-by-remapping-a-digit/2566-maximum-difference-by-remapping-a-digit.py",
+          "sha": "5c7a48149fa068993c80c0a7e98ec946c45200b4",
+          "lastSyncedAt": "2026-10-13T05:37:15.695Z"
         }
       ]
     }
