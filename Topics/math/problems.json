@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:57:38.206Z",
+  "updatedAt": "2026-10-13T05:58:15.268Z",
   "problems": [
     {
       "frontendId": "9",
@@ -464,6 +464,26 @@
           "path": "2600-k-items-with-the-maximum-sum/2600-k-items-with-the-maximum-sum.py",
           "sha": "c381c98e6851d69338ef660502dc1f8e6bd47b50",
           "lastSyncedAt": "2026-10-13T05:37:39.635Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2654",
+      "title": "Minimum Number of Operations to Make All Array Elements Equal to 1",
+      "slug": "minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+      "problemName": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/",
+      "folderPath": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/",
+      "readmePath": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.cpp",
+          "path": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.cpp",
+          "sha": "1e12de3cdb1f01683a08fadf386501bc1f7f9546",
+          "lastSyncedAt": "2026-10-13T05:58:15.268Z"
         }
       ]
     },
