@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-10-13T05:42:09.801Z",
+  "updatedAt": "2026-10-13T05:59:18.766Z",
   "problems": [
     {
       "frontendId": "21",
@@ -24,6 +24,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
           "sha": "195bf59584e40eff532753600882e924651c7d8d",
           "lastSyncedAt": "2026-10-13T05:42:09.801Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1611",
+      "title": "Minimum One Bit Operations to Make Integers Zero",
+      "slug": "minimum-one-bit-operations-to-make-integers-zero",
+      "problemName": "1611-minimum-one-bit-operations-to-make-integers-zero",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/",
+      "folderPath": "1611-minimum-one-bit-operations-to-make-integers-zero/",
+      "readmePath": "1611-minimum-one-bit-operations-to-make-integers-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "path": "1611-minimum-one-bit-operations-to-make-integers-zero/1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "sha": "4faa1d6d1fd98adf257369be67468f866403acf4",
+          "lastSyncedAt": "2026-10-13T05:59:18.766Z"
         }
       ]
     }
