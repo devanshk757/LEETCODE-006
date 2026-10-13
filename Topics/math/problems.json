@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:56:42.827Z",
+  "updatedAt": "2026-10-13T05:57:38.206Z",
   "problems": [
     {
       "frontendId": "9",
@@ -304,6 +304,26 @@
           "path": "1406-stone-game-iii/1406-stone-game-iii.py",
           "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
           "lastSyncedAt": "2026-10-13T05:42:42.873Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1513",
+      "title": "Number of Substrings With Only 1s",
+      "slug": "number-of-substrings-with-only-1s",
+      "problemName": "1513-number-of-substrings-with-only-1s",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-with-only-1s/",
+      "folderPath": "1513-number-of-substrings-with-only-1s/",
+      "readmePath": "1513-number-of-substrings-with-only-1s/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1513-number-of-substrings-with-only-1s.cpp",
+          "path": "1513-number-of-substrings-with-only-1s/1513-number-of-substrings-with-only-1s.cpp",
+          "sha": "c0e1a7feab5f122d03631f01e94f9effdd4ed3f0",
+          "lastSyncedAt": "2026-10-13T05:57:38.206Z"
         }
       ]
     },
