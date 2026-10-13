@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:36:26.911Z",
+  "updatedAt": "2026-10-13T05:36:34.851Z",
   "problems": [
     {
       "frontendId": "55",
@@ -104,6 +104,26 @@
           "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.py",
           "sha": "365758d7827de1038b5ebe54a5bf964eb80d818c",
           "lastSyncedAt": "2026-10-13T05:36:26.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2259",
+      "title": "Remove Digit From Number to Maximize Result",
+      "slug": "remove-digit-from-number-to-maximize-result",
+      "problemName": "2259-remove-digit-from-number-to-maximize-result",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-digit-from-number-to-maximize-result/",
+      "folderPath": "2259-remove-digit-from-number-to-maximize-result/",
+      "readmePath": "2259-remove-digit-from-number-to-maximize-result/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2259-remove-digit-from-number-to-maximize-result.py",
+          "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.py",
+          "sha": "75a1efed702ceab757c337a6b1d7a7e466b1810f",
+          "lastSyncedAt": "2026-10-13T05:36:34.851Z"
         }
       ]
     }
