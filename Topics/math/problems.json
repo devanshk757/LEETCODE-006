@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:48:56.975Z",
+  "updatedAt": "2026-10-13T05:51:17.480Z",
   "problems": [
     {
       "frontendId": "9",
@@ -64,6 +64,26 @@
           "path": "0189-rotate-array/0189-rotate-array.py",
           "sha": "bde5bead5bb9e705fa6c6a7bd75719e0240865e2",
           "lastSyncedAt": "2026-10-13T05:32:21.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0372-super-pow.py",
+          "path": "0372-super-pow/0372-super-pow.py",
+          "sha": "9416b0c8beb8d0334dc306aa117297e36ce6808d",
+          "lastSyncedAt": "2026-10-13T05:51:17.480Z"
         }
       ]
     },
