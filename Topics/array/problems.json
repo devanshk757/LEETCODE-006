@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:58:54.179Z",
+  "updatedAt": "2026-10-13T05:59:35.446Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1204,6 +1204,26 @@
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.py",
           "sha": "0a1ebe935bb03e9ad17a6ba95a254f31595b84b2",
           "lastSyncedAt": "2026-10-13T05:37:02.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2528",
+      "title": "Maximize the Minimum Powered City",
+      "slug": "maximize-the-minimum-powered-city",
+      "problemName": "2528-maximize-the-minimum-powered-city",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-the-minimum-powered-city/",
+      "folderPath": "2528-maximize-the-minimum-powered-city/",
+      "readmePath": "2528-maximize-the-minimum-powered-city/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2528-maximize-the-minimum-powered-city.cpp",
+          "path": "2528-maximize-the-minimum-powered-city/2528-maximize-the-minimum-powered-city.cpp",
+          "sha": "8340b4f458cf95a355ad389ebd5014e5dbfafa41",
+          "lastSyncedAt": "2026-10-13T05:59:35.446Z"
         }
       ]
     },
