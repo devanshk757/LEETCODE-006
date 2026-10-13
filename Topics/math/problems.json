@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:59:18.766Z",
+  "updatedAt": "2026-10-13T06:00:41.189Z",
   "problems": [
     {
       "frontendId": "9",
@@ -364,6 +364,26 @@
           "path": "1611-minimum-one-bit-operations-to-make-integers-zero/1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
           "sha": "4faa1d6d1fd98adf257369be67468f866403acf4",
           "lastSyncedAt": "2026-10-13T05:59:18.766Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1837",
+      "title": "Sum of Digits in Base K",
+      "slug": "sum-of-digits-in-base-k",
+      "problemName": "1837-sum-of-digits-in-base-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-digits-in-base-k/",
+      "folderPath": "1837-sum-of-digits-in-base-k/",
+      "readmePath": "1837-sum-of-digits-in-base-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1837-sum-of-digits-in-base-k.cpp",
+          "path": "1837-sum-of-digits-in-base-k/1837-sum-of-digits-in-base-k.cpp",
+          "sha": "7f77cd69f073e0fd6e2aa7806c1f98ffe07e0509",
+          "lastSyncedAt": "2026-10-13T06:00:41.189Z"
         }
       ]
     },
