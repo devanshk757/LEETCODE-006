@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T05:58:36.774Z",
+  "updatedAt": "2026-10-13T05:59:18.766Z",
   "problems": [
     {
       "frontendId": "53",
@@ -324,6 +324,26 @@
           "path": "1406-stone-game-iii/1406-stone-game-iii.py",
           "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
           "lastSyncedAt": "2026-10-13T05:42:42.873Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1611",
+      "title": "Minimum One Bit Operations to Make Integers Zero",
+      "slug": "minimum-one-bit-operations-to-make-integers-zero",
+      "problemName": "1611-minimum-one-bit-operations-to-make-integers-zero",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/",
+      "folderPath": "1611-minimum-one-bit-operations-to-make-integers-zero/",
+      "readmePath": "1611-minimum-one-bit-operations-to-make-integers-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "path": "1611-minimum-one-bit-operations-to-make-integers-zero/1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
+          "sha": "4faa1d6d1fd98adf257369be67468f866403acf4",
+          "lastSyncedAt": "2026-10-13T05:59:18.766Z"
         }
       ]
     },
