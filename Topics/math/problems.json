@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:37:23.476Z",
+  "updatedAt": "2026-10-13T05:37:32.420Z",
   "problems": [
     {
       "frontendId": "9",
@@ -184,6 +184,26 @@
           "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.py",
           "sha": "455a516f89b173660240aac448561a4e8cfd6f3f",
           "lastSyncedAt": "2026-10-13T05:37:23.476Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2591",
+      "title": "Distribute Money to Maximum Children",
+      "slug": "distribute-money-to-maximum-children",
+      "problemName": "2591-distribute-money-to-maximum-children",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-money-to-maximum-children/",
+      "folderPath": "2591-distribute-money-to-maximum-children/",
+      "readmePath": "2591-distribute-money-to-maximum-children/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2591-distribute-money-to-maximum-children.py",
+          "path": "2591-distribute-money-to-maximum-children/2591-distribute-money-to-maximum-children.py",
+          "sha": "b77c445b98edda7cc741ae5bf5d8cfe130ee7c2a",
+          "lastSyncedAt": "2026-10-13T05:37:32.420Z"
         }
       ]
     }
