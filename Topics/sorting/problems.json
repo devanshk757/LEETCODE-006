@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:37:02.749Z",
+  "updatedAt": "2026-10-13T05:37:23.476Z",
   "problems": [
     {
       "frontendId": "217",
@@ -124,6 +124,26 @@
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.py",
           "sha": "0a1ebe935bb03e9ad17a6ba95a254f31595b84b2",
           "lastSyncedAt": "2026-10-13T05:37:02.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2578",
+      "title": "Split With Minimum Sum",
+      "slug": "split-with-minimum-sum",
+      "problemName": "2578-split-with-minimum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-with-minimum-sum/",
+      "folderPath": "2578-split-with-minimum-sum/",
+      "readmePath": "2578-split-with-minimum-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2578-split-with-minimum-sum.py",
+          "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.py",
+          "sha": "455a516f89b173660240aac448561a4e8cfd6f3f",
+          "lastSyncedAt": "2026-10-13T05:37:23.476Z"
         }
       ]
     }
