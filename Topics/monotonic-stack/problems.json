@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-10-13T05:50:08.254Z",
+  "updatedAt": "2026-10-13T05:58:54.179Z",
   "problems": [
     {
       "frontendId": "654",
@@ -24,6 +24,26 @@
           "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.py",
           "sha": "c7634fa7aab9abfc8be1207482cecda1014f9a56",
           "lastSyncedAt": "2026-10-13T05:50:08.254Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3542",
+      "title": "Minimum Operations to Convert All Elements to Zero",
+      "slug": "minimum-operations-to-convert-all-elements-to-zero",
+      "problemName": "3542-minimum-operations-to-convert-all-elements-to-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/",
+      "folderPath": "3542-minimum-operations-to-convert-all-elements-to-zero/",
+      "readmePath": "3542-minimum-operations-to-convert-all-elements-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3542-minimum-operations-to-convert-all-elements-to-zero.cpp",
+          "path": "3542-minimum-operations-to-convert-all-elements-to-zero/3542-minimum-operations-to-convert-all-elements-to-zero.cpp",
+          "sha": "f0962eb270c016b707c717cb463224d8a1019e1a",
+          "lastSyncedAt": "2026-10-13T05:58:54.179Z"
         }
       ]
     }
