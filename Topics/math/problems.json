@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:40:43.572Z",
+  "updatedAt": "2026-10-13T05:41:11.019Z",
   "problems": [
     {
       "frontendId": "9",
@@ -64,6 +64,26 @@
           "path": "0189-rotate-array/0189-rotate-array.py",
           "sha": "bde5bead5bb9e705fa6c6a7bd75719e0240865e2",
           "lastSyncedAt": "2026-10-13T05:32:21.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "0976-largest-perimeter-triangle/",
+      "readmePath": "0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0976-largest-perimeter-triangle.py",
+          "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.py",
+          "sha": "82c2491b567047486a9bdedabdff23f83fcb8d61",
+          "lastSyncedAt": "2026-10-13T05:41:11.019Z"
         }
       ]
     },
