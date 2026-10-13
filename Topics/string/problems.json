@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T06:00:56.159Z",
+  "updatedAt": "2026-10-13T06:01:11.813Z",
   "problems": [
     {
       "frontendId": "28",
@@ -44,6 +44,26 @@
           "path": "0058-length-of-last-word/0058-length-of-last-word.cpp",
           "sha": "a9e99d6fabf24c3015550c89d1f757137ed83a73",
           "lastSyncedAt": "2026-10-13T05:31:35.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0067-add-binary.cpp",
+          "path": "0067-add-binary/0067-add-binary.cpp",
+          "sha": "8b700fccd4aaf60e46a54164d9a1d5394cc69dc0",
+          "lastSyncedAt": "2026-10-13T06:01:11.813Z"
         }
       ]
     },
