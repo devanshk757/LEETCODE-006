@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-10-13T05:53:02.332Z",
+  "updatedAt": "2026-10-13T05:59:53.264Z",
   "problems": [
     {
       "frontendId": "215",
@@ -184,6 +184,26 @@
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.py",
           "sha": "2d8acfff7e9ce9e7654c1967b733d72fa5afdbc2",
           "lastSyncedAt": "2026-10-13T05:43:38.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3607",
+      "title": "Power Grid Maintenance",
+      "slug": "power-grid-maintenance",
+      "problemName": "3607-power-grid-maintenance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/power-grid-maintenance/",
+      "folderPath": "3607-power-grid-maintenance/",
+      "readmePath": "3607-power-grid-maintenance/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3607-power-grid-maintenance.cpp",
+          "path": "3607-power-grid-maintenance/3607-power-grid-maintenance.cpp",
+          "sha": "ebddbfd2deca6a6a7e10d83e09fc101a026080a8",
+          "lastSyncedAt": "2026-10-13T05:59:53.264Z"
         }
       ]
     }
