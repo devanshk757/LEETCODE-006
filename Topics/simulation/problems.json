@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-10-13T05:29:02.404Z",
+  "updatedAt": "2026-10-13T05:29:25.736Z",
   "problems": [
     {
       "frontendId": "657",
@@ -24,6 +24,26 @@
           "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.py",
           "sha": "86777eae759143179f013ee5e591a3b1770e409a",
           "lastSyncedAt": "2026-10-13T05:29:02.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2149-rearrange-array-elements-by-sign.py",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
+          "sha": "538c115e3bcfe1c0546aa679d5a1705b5aa12279",
+          "lastSyncedAt": "2026-10-13T05:29:25.736Z"
         }
       ]
     }
