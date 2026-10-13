@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "enumeration",
+    "name": "Enumeration",
+    "tagId": "61066"
+  },
+  "updatedAt": "2026-10-13T05:32:39.802Z",
+  "problems": [
+    {
+      "frontendId": "3954",
+      "title": "Sum of Compatible Numbers in Range I",
+      "slug": "sum-of-compatible-numbers-in-range-i",
+      "problemName": "3954-sum-of-compatible-numbers-in-range-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/",
+      "folderPath": "3954-sum-of-compatible-numbers-in-range-i/",
+      "readmePath": "3954-sum-of-compatible-numbers-in-range-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3954-sum-of-compatible-numbers-in-range-i.py",
+          "path": "3954-sum-of-compatible-numbers-in-range-i/3954-sum-of-compatible-numbers-in-range-i.py",
+          "sha": "c47b2e7e4513c1b1708eac0fbb41b3b9af455991",
+          "lastSyncedAt": "2026-10-13T05:32:39.802Z"
+        }
+      ]
+    }
+  ]
+}
