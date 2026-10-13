@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T05:35:53.157Z",
+  "updatedAt": "2026-10-13T05:38:11.300Z",
   "problems": [
     {
       "frontendId": "55",
@@ -244,6 +244,26 @@
           "path": "1668-maximum-repeating-substring/1668-maximum-repeating-substring.py",
           "sha": "8cbbf0723d1a7a91089720d4b186a69bfe938610",
           "lastSyncedAt": "2026-10-13T05:32:52.400Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2900",
+      "title": "Longest Unequal Adjacent Groups Subsequence I",
+      "slug": "longest-unequal-adjacent-groups-subsequence-i",
+      "problemName": "2900-longest-unequal-adjacent-groups-subsequence-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-i/",
+      "folderPath": "2900-longest-unequal-adjacent-groups-subsequence-i/",
+      "readmePath": "2900-longest-unequal-adjacent-groups-subsequence-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2900-longest-unequal-adjacent-groups-subsequence-i.py",
+          "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.py",
+          "sha": "500b776fb982fc12344e012377a182bfc20f3705",
+          "lastSyncedAt": "2026-10-13T05:38:11.300Z"
         }
       ]
     },
