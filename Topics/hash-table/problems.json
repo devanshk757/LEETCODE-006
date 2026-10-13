@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-10-13T05:55:49.248Z",
+  "updatedAt": "2026-10-13T05:56:20.488Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.py",
           "sha": "637268190ef738f0293840531521a74020ac151a",
           "lastSyncedAt": "2026-10-13T05:46:37.386Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3731-find-missing-elements.py",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.py",
+          "sha": "51132629d27527f49a61cb7ccdf7181ee4aaac6b",
+          "lastSyncedAt": "2026-10-13T05:56:20.488Z"
         }
       ]
     },
