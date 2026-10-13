@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "radix-sort",
+    "name": "Radix Sort",
+    "tagId": "61061"
+  },
+  "updatedAt": "2026-10-13T05:47:11.397Z",
+  "problems": [
+    {
+      "frontendId": "2343",
+      "title": "Query Kth Smallest Trimmed Number",
+      "slug": "query-kth-smallest-trimmed-number",
+      "problemName": "2343-query-kth-smallest-trimmed-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/query-kth-smallest-trimmed-number/",
+      "folderPath": "2343-query-kth-smallest-trimmed-number/",
+      "readmePath": "2343-query-kth-smallest-trimmed-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2343-query-kth-smallest-trimmed-number.py",
+          "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.py",
+          "sha": "19e7cdee3cb8418079609e3ce27da9da1ecd01cd",
+          "lastSyncedAt": "2026-10-13T05:47:11.397Z"
+        }
+      ]
+    }
+  ]
+}
