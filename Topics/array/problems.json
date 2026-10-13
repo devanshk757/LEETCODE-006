@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:36:26.911Z",
+  "updatedAt": "2026-10-13T05:36:50.803Z",
   "problems": [
     {
       "frontendId": "55",
@@ -304,6 +304,26 @@
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "538c115e3bcfe1c0546aa679d5a1705b5aa12279",
           "lastSyncedAt": "2026-10-13T05:32:12.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2335",
+      "title": "Minimum Amount of Time to Fill Cups",
+      "slug": "minimum-amount-of-time-to-fill-cups",
+      "problemName": "2335-minimum-amount-of-time-to-fill-cups",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/",
+      "folderPath": "2335-minimum-amount-of-time-to-fill-cups/",
+      "readmePath": "2335-minimum-amount-of-time-to-fill-cups/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2335-minimum-amount-of-time-to-fill-cups.py",
+          "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.py",
+          "sha": "a42226dd19d968d3a583c7fc3c307e51fc06ac7b",
+          "lastSyncedAt": "2026-10-13T05:36:50.803Z"
         }
       ]
     }
