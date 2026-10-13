@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:38:48.268Z",
+  "updatedAt": "2026-10-13T05:39:03.728Z",
   "problems": [
     {
       "frontendId": "217",
@@ -204,6 +204,26 @@
           "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.py",
           "sha": "b200b45f6e237a3c5c154e7981beae80632e560c",
           "lastSyncedAt": "2026-10-13T05:38:48.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3684",
+      "title": "Maximize Sum of At Most K Distinct Elements",
+      "slug": "maximize-sum-of-at-most-k-distinct-elements",
+      "problemName": "3684-maximize-sum-of-at-most-k-distinct-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/",
+      "folderPath": "3684-maximize-sum-of-at-most-k-distinct-elements/",
+      "readmePath": "3684-maximize-sum-of-at-most-k-distinct-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.py",
+          "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.py",
+          "sha": "655724b7dc5d0a2b136744855d3dd81e3739e21c",
+          "lastSyncedAt": "2026-10-13T05:39:03.728Z"
         }
       ]
     }
