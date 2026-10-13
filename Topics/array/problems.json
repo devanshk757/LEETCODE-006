@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:59:53.264Z",
+  "updatedAt": "2026-10-13T06:00:18.059Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1344,6 +1344,26 @@
           "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.py",
           "sha": "d198b20a61a65d74b258d978daecdcc090e7539b",
           "lastSyncedAt": "2026-10-13T05:38:31.067Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3321",
+      "title": "Find X-Sum of All K-Long Subarrays II",
+      "slug": "find-x-sum-of-all-k-long-subarrays-ii",
+      "problemName": "3321-find-x-sum-of-all-k-long-subarrays-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-ii/",
+      "folderPath": "3321-find-x-sum-of-all-k-long-subarrays-ii/",
+      "readmePath": "3321-find-x-sum-of-all-k-long-subarrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3321-find-x-sum-of-all-k-long-subarrays-ii.cpp",
+          "path": "3321-find-x-sum-of-all-k-long-subarrays-ii/3321-find-x-sum-of-all-k-long-subarrays-ii.cpp",
+          "sha": "a639f435661e9c1a99a607587c9efcc95f415df4",
+          "lastSyncedAt": "2026-10-13T06:00:18.059Z"
         }
       ]
     },
