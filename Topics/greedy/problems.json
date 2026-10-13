@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:43:38.584Z",
+  "updatedAt": "2026-10-13T05:43:55.792Z",
   "problems": [
     {
       "frontendId": "55",
@@ -384,6 +384,26 @@
           "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.py",
           "sha": "365758d7827de1038b5ebe54a5bf964eb80d818c",
           "lastSyncedAt": "2026-10-13T05:36:26.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2160",
+      "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+      "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+      "problemName": "2160-minimum-sum-of-four-digit-number-after-splitting-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "folderPath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/",
+      "readmePath": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2160-minimum-sum-of-four-digit-number-after-splitting-digits.py",
+          "path": "2160-minimum-sum-of-four-digit-number-after-splitting-digits/2160-minimum-sum-of-four-digit-number-after-splitting-digits.py",
+          "sha": "4770111507cac45ae3c25e4b53f459ddb5ebb430",
+          "lastSyncedAt": "2026-10-13T05:43:55.792Z"
         }
       ]
     },
