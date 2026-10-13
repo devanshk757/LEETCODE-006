@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:52:14.929Z",
+  "updatedAt": "2026-10-13T05:52:28.023Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "b83539f7d196880beef172ee65cbaf5f7dc299b3",
           "lastSyncedAt": "2026-10-13T05:34:54.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "307",
+      "title": "Range Sum Query - Mutable",
+      "slug": "range-sum-query-mutable",
+      "problemName": "0307-range-sum-query-mutable",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-mutable/",
+      "folderPath": "0307-range-sum-query-mutable/",
+      "readmePath": "0307-range-sum-query-mutable/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0307-range-sum-query-mutable.py",
+          "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.py",
+          "sha": "24e02d29c8435fea4a1d855e72710d175c7d3788",
+          "lastSyncedAt": "2026-10-13T05:52:28.023Z"
         }
       ]
     },
