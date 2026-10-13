@@ -5,8 +5,28 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-10-13T05:41:11.019Z",
+  "updatedAt": "2026-10-13T05:45:14.057Z",
   "problems": [
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "89e806ccc78b40501313534bb494fd304812e9da",
+          "lastSyncedAt": "2026-10-13T05:45:14.057Z"
+        }
+      ]
+    },
     {
       "frontendId": "976",
       "title": "Largest Perimeter Triangle",
