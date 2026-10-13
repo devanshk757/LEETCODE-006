@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-13T05:53:16.685Z",
+  "updatedAt": "2026-10-13T05:53:29.978Z",
   "problems": [
+    {
+      "frontendId": "109",
+      "title": "Convert Sorted List to Binary Search Tree",
+      "slug": "convert-sorted-list-to-binary-search-tree",
+      "problemName": "0109-convert-sorted-list-to-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/",
+      "folderPath": "0109-convert-sorted-list-to-binary-search-tree/",
+      "readmePath": "0109-convert-sorted-list-to-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0109-convert-sorted-list-to-binary-search-tree.py",
+          "path": "0109-convert-sorted-list-to-binary-search-tree/0109-convert-sorted-list-to-binary-search-tree.py",
+          "sha": "5c650bef4d33e3b5d5679d60aa978b0fd464365e",
+          "lastSyncedAt": "2026-10-13T05:53:29.978Z"
+        }
+      ]
+    },
     {
       "frontendId": "148",
       "title": "Sort List",
