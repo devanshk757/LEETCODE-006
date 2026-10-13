@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T05:41:11.019Z",
+  "updatedAt": "2026-10-13T05:42:42.873Z",
   "problems": [
     {
       "frontendId": "9",
@@ -184,6 +184,26 @@
           "path": "1323-maximum-69-number/1323-maximum-69-number.py",
           "sha": "a08ce7a6e4695b1756f10f372ee008ad0e96d8f8",
           "lastSyncedAt": "2026-10-13T05:40:25.041Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1406-stone-game-iii.py",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.py",
+          "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
+          "lastSyncedAt": "2026-10-13T05:42:42.873Z"
         }
       ]
     },
