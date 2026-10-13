@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:59:35.446Z",
+  "updatedAt": "2026-10-13T05:59:53.264Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1424,6 +1424,26 @@
           "path": "3542-minimum-operations-to-convert-all-elements-to-zero/3542-minimum-operations-to-convert-all-elements-to-zero.cpp",
           "sha": "f0962eb270c016b707c717cb463224d8a1019e1a",
           "lastSyncedAt": "2026-10-13T05:58:54.179Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3607",
+      "title": "Power Grid Maintenance",
+      "slug": "power-grid-maintenance",
+      "problemName": "3607-power-grid-maintenance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/power-grid-maintenance/",
+      "folderPath": "3607-power-grid-maintenance/",
+      "readmePath": "3607-power-grid-maintenance/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3607-power-grid-maintenance.cpp",
+          "path": "3607-power-grid-maintenance/3607-power-grid-maintenance.cpp",
+          "sha": "ebddbfd2deca6a6a7e10d83e09fc101a026080a8",
+          "lastSyncedAt": "2026-10-13T05:59:53.264Z"
         }
       ]
     },
