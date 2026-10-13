@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "cartesian-tree",
+    "name": "Cartesian Tree",
+    "tagId": "95943"
+  },
+  "updatedAt": "2026-10-13T05:50:08.254Z",
+  "problems": [
+    {
+      "frontendId": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "problemName": "0654-maximum-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-binary-tree/",
+      "folderPath": "0654-maximum-binary-tree/",
+      "readmePath": "0654-maximum-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0654-maximum-binary-tree.py",
+          "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.py",
+          "sha": "c7634fa7aab9abfc8be1207482cecda1014f9a56",
+          "lastSyncedAt": "2026-10-13T05:50:08.254Z"
+        }
+      ]
+    }
+  ]
+}
