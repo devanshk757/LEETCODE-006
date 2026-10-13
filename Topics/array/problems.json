@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:39:54.625Z",
+  "updatedAt": "2026-10-13T05:40:02.202Z",
   "problems": [
     {
       "frontendId": "55",
@@ -224,6 +224,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.cpp",
           "sha": "9d08ae692131c3b63dcb55416068b535aa6de73a",
           "lastSyncedAt": "2026-10-13T05:35:27.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1710",
+      "title": "Maximum Units on a Truck",
+      "slug": "maximum-units-on-a-truck",
+      "problemName": "1710-maximum-units-on-a-truck",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-units-on-a-truck/",
+      "folderPath": "1710-maximum-units-on-a-truck/",
+      "readmePath": "1710-maximum-units-on-a-truck/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1710-maximum-units-on-a-truck.py",
+          "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.py",
+          "sha": "d9fd417f1c03caba5a8cd8c0ec9fa94ac27bfa51",
+          "lastSyncedAt": "2026-10-13T05:40:02.202Z"
         }
       ]
     },
