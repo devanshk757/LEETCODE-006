@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:36:34.851Z",
+  "updatedAt": "2026-10-13T05:36:44.151Z",
   "problems": [
     {
       "frontendId": "58",
@@ -224,6 +224,26 @@
           "path": "2027-minimum-moves-to-convert-string/2027-minimum-moves-to-convert-string.py",
           "sha": "c8713c3d0d1d0f134faf6eee02757122771c351a",
           "lastSyncedAt": "2026-10-13T05:36:20.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2224",
+      "title": "Minimum Number of Operations to Convert Time",
+      "slug": "minimum-number-of-operations-to-convert-time",
+      "problemName": "2224-minimum-number-of-operations-to-convert-time",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-operations-to-convert-time/",
+      "folderPath": "2224-minimum-number-of-operations-to-convert-time/",
+      "readmePath": "2224-minimum-number-of-operations-to-convert-time/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2224-minimum-number-of-operations-to-convert-time.py",
+          "path": "2224-minimum-number-of-operations-to-convert-time/2224-minimum-number-of-operations-to-convert-time.py",
+          "sha": "76009194d2170034a0cab8a9a9893842206b2346",
+          "lastSyncedAt": "2026-10-13T05:36:44.151Z"
         }
       ]
     },
