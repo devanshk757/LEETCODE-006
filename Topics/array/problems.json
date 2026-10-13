@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T06:04:16.672Z",
+  "updatedAt": "2026-10-13T06:04:35.288Z",
   "problems": [
     {
       "frontendId": "1",
@@ -443,7 +443,7 @@
           "filename": "0349-intersection-of-two-arrays.cpp",
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "1d6bb32e6d22fa77a65c4c48c9f31abd1de0d733",
-          "lastSyncedAt": "2026-10-13T05:34:35.629Z"
+          "lastSyncedAt": "2026-10-13T06:04:35.288Z"
         }
       ]
     },
