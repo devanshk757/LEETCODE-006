@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:49:51.238Z",
+  "updatedAt": "2026-10-13T05:50:08.254Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.py",
           "sha": "716117a2d20c4bc17af4456ecde2409b4f220161",
           "lastSyncedAt": "2026-10-13T05:44:52.940Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "problemName": "0654-maximum-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-binary-tree/",
+      "folderPath": "0654-maximum-binary-tree/",
+      "readmePath": "0654-maximum-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0654-maximum-binary-tree.py",
+          "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.py",
+          "sha": "c7634fa7aab9abfc8be1207482cecda1014f9a56",
+          "lastSyncedAt": "2026-10-13T05:50:08.254Z"
         }
       ]
     },
