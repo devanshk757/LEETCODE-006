@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-13T06:00:47.540Z",
+  "updatedAt": "2026-10-13T06:00:56.159Z",
   "problems": [
     {
       "frontendId": "9",
@@ -104,6 +104,26 @@
           "path": "0372-super-pow/0372-super-pow.py",
           "sha": "9416b0c8beb8d0334dc306aa117297e36ce6808d",
           "lastSyncedAt": "2026-10-13T05:51:17.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "405",
+      "title": "Convert a Number to Hexadecimal",
+      "slug": "convert-a-number-to-hexadecimal",
+      "problemName": "0405-convert-a-number-to-hexadecimal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/",
+      "folderPath": "0405-convert-a-number-to-hexadecimal/",
+      "readmePath": "0405-convert-a-number-to-hexadecimal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0405-convert-a-number-to-hexadecimal.cpp",
+          "path": "0405-convert-a-number-to-hexadecimal/0405-convert-a-number-to-hexadecimal.cpp",
+          "sha": "dbe7424f0f7bffd78cc5ac5be9f8e7411e8db8c5",
+          "lastSyncedAt": "2026-10-13T06:00:56.159Z"
         }
       ]
     },
