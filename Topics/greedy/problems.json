@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:38:22.558Z",
+  "updatedAt": "2026-10-13T05:38:31.067Z",
   "problems": [
     {
       "frontendId": "55",
@@ -364,6 +364,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.py",
           "sha": "5ffec46a20849edf79ec2a22f3acd839e33eab07",
           "lastSyncedAt": "2026-10-13T05:38:22.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3074",
+      "title": "Apple Redistribution into Boxes",
+      "slug": "apple-redistribution-into-boxes",
+      "problemName": "3074-apple-redistribution-into-boxes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/apple-redistribution-into-boxes/",
+      "folderPath": "3074-apple-redistribution-into-boxes/",
+      "readmePath": "3074-apple-redistribution-into-boxes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3074-apple-redistribution-into-boxes.py",
+          "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.py",
+          "sha": "d198b20a61a65d74b258d978daecdcc090e7539b",
+          "lastSyncedAt": "2026-10-13T05:38:31.067Z"
         }
       ]
     }
