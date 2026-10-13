@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "impartial-game",
+    "name": "Impartial Game",
+    "tagId": "122083"
+  },
+  "updatedAt": "2026-10-13T05:33:02.949Z",
+  "problems": [
+    {
+      "frontendId": "1025",
+      "title": "Divisor Game",
+      "slug": "divisor-game",
+      "problemName": "1025-divisor-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divisor-game/",
+      "folderPath": "1025-divisor-game/",
+      "readmePath": "1025-divisor-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1025-divisor-game.py",
+          "path": "1025-divisor-game/1025-divisor-game.py",
+          "sha": "e5cd5af836742117e7a729285a239b86e80994ba",
+          "lastSyncedAt": "2026-10-13T05:33:02.949Z"
+        }
+      ]
+    }
+  ]
+}
