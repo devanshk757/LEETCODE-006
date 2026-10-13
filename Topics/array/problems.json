@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:41:01.292Z",
+  "updatedAt": "2026-10-13T05:41:11.019Z",
   "problems": [
     {
       "frontendId": "55",
@@ -164,6 +164,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
           "sha": "540b8067c966bbf026cb0c093266815bac8ff69d",
           "lastSyncedAt": "2026-10-13T05:33:20.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "0976-largest-perimeter-triangle/",
+      "readmePath": "0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0976-largest-perimeter-triangle.py",
+          "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.py",
+          "sha": "82c2491b567047486a9bdedabdff23f83fcb8d61",
+          "lastSyncedAt": "2026-10-13T05:41:11.019Z"
         }
       ]
     },
