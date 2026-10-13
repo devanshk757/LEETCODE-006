@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-10-13T05:33:02.949Z",
+  "updatedAt": "2026-10-13T05:42:42.873Z",
   "problems": [
     {
       "frontendId": "1025",
@@ -24,6 +24,26 @@
           "path": "1025-divisor-game/1025-divisor-game.py",
           "sha": "e5cd5af836742117e7a729285a239b86e80994ba",
           "lastSyncedAt": "2026-10-13T05:33:02.949Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1406-stone-game-iii.py",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.py",
+          "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
+          "lastSyncedAt": "2026-10-13T05:42:42.873Z"
         }
       ]
     }
