@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-10-13T05:42:09.801Z",
+  "updatedAt": "2026-10-13T05:53:16.685Z",
   "problems": [
     {
       "frontendId": "21",
@@ -24,6 +24,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
           "sha": "195bf59584e40eff532753600882e924651c7d8d",
           "lastSyncedAt": "2026-10-13T05:42:09.801Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "0148-sort-list/",
+      "readmePath": "0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0148-sort-list.py",
+          "path": "0148-sort-list/0148-sort-list.py",
+          "sha": "788759cf150307bc9dbb0a8c48214b774db2d2e9",
+          "lastSyncedAt": "2026-10-13T05:53:16.685Z"
         }
       ]
     }
