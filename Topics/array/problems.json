@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:44:07.076Z",
+  "updatedAt": "2026-10-13T05:44:33.286Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.py",
           "sha": "d198b20a61a65d74b258d978daecdcc090e7539b",
           "lastSyncedAt": "2026-10-13T05:38:31.067Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3402",
+      "title": "Minimum Operations to Make Columns Strictly Increasing",
+      "slug": "minimum-operations-to-make-columns-strictly-increasing",
+      "problemName": "3402-minimum-operations-to-make-columns-strictly-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-columns-strictly-increasing/",
+      "folderPath": "3402-minimum-operations-to-make-columns-strictly-increasing/",
+      "readmePath": "3402-minimum-operations-to-make-columns-strictly-increasing/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3402-minimum-operations-to-make-columns-strictly-increasing.py",
+          "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.py",
+          "sha": "0874aa6cebeabe224a1476dbb32aa5136c0fcfec",
+          "lastSyncedAt": "2026-10-13T05:44:33.286Z"
         }
       ]
     },
