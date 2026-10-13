@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:47:49.069Z",
+  "updatedAt": "2026-10-13T05:48:32.796Z",
   "problems": [
     {
       "frontendId": "217",
@@ -84,6 +84,26 @@
           "path": "0561-array-partition/0561-array-partition.py",
           "sha": "1743f8927b010425bdd30ac3546c9e9cbce3a9fc",
           "lastSyncedAt": "2026-10-13T05:45:02.056Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0973-k-closest-points-to-origin.py",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.py",
+          "sha": "a37741d92846683bd71db43ef52ed7580a711ae9",
+          "lastSyncedAt": "2026-10-13T05:48:32.796Z"
         }
       ]
     },
