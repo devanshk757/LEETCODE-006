@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:58:36.774Z",
+  "updatedAt": "2026-10-13T06:00:47.540Z",
   "problems": [
     {
       "frontendId": "28",
@@ -164,6 +164,26 @@
           "path": "0474-ones-and-zeroes/0474-ones-and-zeroes.cpp",
           "sha": "965b650499c2467412dacca82fca0e632c361492",
           "lastSyncedAt": "2026-10-13T05:58:36.774Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "504",
+      "title": "Base 7",
+      "slug": "base-7",
+      "problemName": "0504-base-7",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/base-7/",
+      "folderPath": "0504-base-7/",
+      "readmePath": "0504-base-7/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0504-base-7.cpp",
+          "path": "0504-base-7/0504-base-7.cpp",
+          "sha": "273839d7635f78a5bc15ae9abc8a171f2da808d7",
+          "lastSyncedAt": "2026-10-13T06:00:47.540Z"
         }
       ]
     },
