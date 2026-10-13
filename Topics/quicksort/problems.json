@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "quicksort",
+    "name": "Quicksort",
+    "tagId": "68362"
+  },
+  "updatedAt": "2026-10-13T05:41:11.019Z",
+  "problems": [
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "0976-largest-perimeter-triangle/",
+      "readmePath": "0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0976-largest-perimeter-triangle.py",
+          "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.py",
+          "sha": "82c2491b567047486a9bdedabdff23f83fcb8d61",
+          "lastSyncedAt": "2026-10-13T05:41:11.019Z"
+        }
+      ]
+    }
+  ]
+}
