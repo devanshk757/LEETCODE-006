@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:37:15.695Z",
+  "updatedAt": "2026-10-13T05:37:23.476Z",
   "problems": [
     {
       "frontendId": "55",
@@ -204,6 +204,26 @@
           "path": "2566-maximum-difference-by-remapping-a-digit/2566-maximum-difference-by-remapping-a-digit.py",
           "sha": "5c7a48149fa068993c80c0a7e98ec946c45200b4",
           "lastSyncedAt": "2026-10-13T05:37:15.695Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2578",
+      "title": "Split With Minimum Sum",
+      "slug": "split-with-minimum-sum",
+      "problemName": "2578-split-with-minimum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-with-minimum-sum/",
+      "folderPath": "2578-split-with-minimum-sum/",
+      "readmePath": "2578-split-with-minimum-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2578-split-with-minimum-sum.py",
+          "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.py",
+          "sha": "455a516f89b173660240aac448561a4e8cfd6f3f",
+          "lastSyncedAt": "2026-10-13T05:37:23.476Z"
         }
       ]
     }
