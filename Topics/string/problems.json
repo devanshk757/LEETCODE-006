@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:58:03.909Z",
+  "updatedAt": "2026-10-13T05:58:36.774Z",
   "problems": [
     {
       "frontendId": "28",
@@ -144,6 +144,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.py",
           "sha": "74792f0467f84171f048dfc943fef834e5f2b254",
           "lastSyncedAt": "2026-10-13T05:45:29.295Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "474",
+      "title": "Ones and Zeroes",
+      "slug": "ones-and-zeroes",
+      "problemName": "0474-ones-and-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ones-and-zeroes/",
+      "folderPath": "0474-ones-and-zeroes/",
+      "readmePath": "0474-ones-and-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0474-ones-and-zeroes.cpp",
+          "path": "0474-ones-and-zeroes/0474-ones-and-zeroes.cpp",
+          "sha": "965b650499c2467412dacca82fca0e632c361492",
+          "lastSyncedAt": "2026-10-13T05:58:36.774Z"
         }
       ]
     },
