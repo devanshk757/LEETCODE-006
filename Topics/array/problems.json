@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:41:31.906Z",
+  "updatedAt": "2026-10-13T05:41:44.620Z",
   "problems": [
     {
       "frontendId": "55",
@@ -164,6 +164,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
           "sha": "540b8067c966bbf026cb0c093266815bac8ff69d",
           "lastSyncedAt": "2026-10-13T05:33:20.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "0860-lemonade-change/",
+      "readmePath": "0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0860-lemonade-change.py",
+          "path": "0860-lemonade-change/0860-lemonade-change.py",
+          "sha": "77e19090a82593ea0f10887a0a4cac232beaaa43",
+          "lastSyncedAt": "2026-10-13T05:41:44.620Z"
         }
       ]
     },
