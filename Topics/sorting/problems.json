@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-13T05:41:11.019Z",
+  "updatedAt": "2026-10-13T05:43:38.584Z",
   "problems": [
     {
       "frontendId": "217",
@@ -184,6 +184,26 @@
           "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.py",
           "sha": "a42226dd19d968d3a583c7fc3c307e51fc06ac7b",
           "lastSyncedAt": "2026-10-13T05:36:50.803Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2357",
+      "title": "Make Array Zero by Subtracting Equal Amounts",
+      "slug": "make-array-zero-by-subtracting-equal-amounts",
+      "problemName": "2357-make-array-zero-by-subtracting-equal-amounts",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/",
+      "folderPath": "2357-make-array-zero-by-subtracting-equal-amounts/",
+      "readmePath": "2357-make-array-zero-by-subtracting-equal-amounts/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2357-make-array-zero-by-subtracting-equal-amounts.py",
+          "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.py",
+          "sha": "2d8acfff7e9ce9e7654c1967b733d72fa5afdbc2",
+          "lastSyncedAt": "2026-10-13T05:43:38.584Z"
         }
       ]
     },
