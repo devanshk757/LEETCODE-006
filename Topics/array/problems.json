@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-13T05:36:08.001Z",
+  "updatedAt": "2026-10-13T05:36:26.911Z",
   "problems": [
     {
       "frontendId": "55",
@@ -264,6 +264,26 @@
           "path": "2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.py",
           "sha": "e4736b94966884f0b5afbac6ee28e32fb5b918fa",
           "lastSyncedAt": "2026-10-13T05:36:00.241Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2144",
+      "title": "Minimum Cost of Buying Candies With Discount",
+      "slug": "minimum-cost-of-buying-candies-with-discount",
+      "problemName": "2144-minimum-cost-of-buying-candies-with-discount",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/",
+      "folderPath": "2144-minimum-cost-of-buying-candies-with-discount/",
+      "readmePath": "2144-minimum-cost-of-buying-candies-with-discount/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2144-minimum-cost-of-buying-candies-with-discount.py",
+          "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.py",
+          "sha": "365758d7827de1038b5ebe54a5bf964eb80d818c",
+          "lastSyncedAt": "2026-10-13T05:36:26.911Z"
         }
       ]
     },
