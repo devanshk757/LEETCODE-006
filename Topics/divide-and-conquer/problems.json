@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-13T05:46:50.694Z",
+  "updatedAt": "2026-10-13T05:47:01.655Z",
   "problems": [
+    {
+      "frontendId": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "problemName": "3537-fill-a-special-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fill-a-special-grid/",
+      "folderPath": "3537-fill-a-special-grid/",
+      "readmePath": "3537-fill-a-special-grid/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3537-fill-a-special-grid.py",
+          "path": "3537-fill-a-special-grid/3537-fill-a-special-grid.py",
+          "sha": "b003ed90a021aaca666dc89663486b7cc5f78149",
+          "lastSyncedAt": "2026-10-13T05:47:01.655Z"
+        }
+      ]
+    },
     {
       "frontendId": "3653",
       "title": "XOR After Range Multiplication Queries I",
