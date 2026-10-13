@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-13T05:36:44.151Z",
+  "updatedAt": "2026-10-13T05:38:02.596Z",
   "problems": [
     {
       "frontendId": "58",
@@ -264,6 +264,26 @@
           "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.py",
           "sha": "75a1efed702ceab757c337a6b1d7a7e466b1810f",
           "lastSyncedAt": "2026-10-13T05:36:34.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2864",
+      "title": "Maximum Odd Binary Number",
+      "slug": "maximum-odd-binary-number",
+      "problemName": "2864-maximum-odd-binary-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-odd-binary-number/",
+      "folderPath": "2864-maximum-odd-binary-number/",
+      "readmePath": "2864-maximum-odd-binary-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2864-maximum-odd-binary-number.py",
+          "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.py",
+          "sha": "a864e74d6c8a8e099167f621263085925ceeb255",
+          "lastSyncedAt": "2026-10-13T05:38:02.596Z"
         }
       ]
     }
