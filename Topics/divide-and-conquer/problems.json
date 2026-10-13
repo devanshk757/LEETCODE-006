@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-13T05:48:32.796Z",
+  "updatedAt": "2026-10-13T05:48:56.975Z",
   "problems": [
+    {
+      "frontendId": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "problemName": "0932-beautiful-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/beautiful-array/",
+      "folderPath": "0932-beautiful-array/",
+      "readmePath": "0932-beautiful-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0932-beautiful-array.py",
+          "path": "0932-beautiful-array/0932-beautiful-array.py",
+          "sha": "28637224dc04becf215dadac4792652920e4a069",
+          "lastSyncedAt": "2026-10-13T05:48:56.975Z"
+        }
+      ]
+    },
     {
       "frontendId": "973",
       "title": "K Closest Points to Origin",
