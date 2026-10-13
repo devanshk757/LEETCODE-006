@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-10-13T05:45:14.057Z",
+  "updatedAt": "2026-10-13T05:53:16.685Z",
   "problems": [
     {
       "frontendId": "125",
@@ -24,6 +24,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.py",
           "sha": "3b437c39cf7d046bc1cb47225dcaa53c2fb232f5",
           "lastSyncedAt": "2026-10-13T05:31:54.193Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "0148-sort-list/",
+      "readmePath": "0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0148-sort-list.py",
+          "path": "0148-sort-list/0148-sort-list.py",
+          "sha": "788759cf150307bc9dbb0a8c48214b774db2d2e9",
+          "lastSyncedAt": "2026-10-13T05:53:16.685Z"
         }
       ]
     },
