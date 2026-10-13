@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-13T05:50:33.228Z",
+  "updatedAt": "2026-10-13T05:50:42.665Z",
   "problems": [
+    {
+      "frontendId": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "problemName": "0427-construct-quad-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-quad-tree/",
+      "folderPath": "0427-construct-quad-tree/",
+      "readmePath": "0427-construct-quad-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0427-construct-quad-tree.py",
+          "path": "0427-construct-quad-tree/0427-construct-quad-tree.py",
+          "sha": "9e67553cb2ee7b838265c9d3f9eea19ba0d318f5",
+          "lastSyncedAt": "2026-10-13T05:50:42.665Z"
+        }
+      ]
+    },
     {
       "frontendId": "558",
       "title": "Logical OR of Two Binary Grids Represented as Quad-Trees",
