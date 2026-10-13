@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "breadth-first-search",
+    "name": "Breadth-First Search",
+    "tagId": "22"
+  },
+  "updatedAt": "2026-10-13T05:45:40.757Z",
+  "problems": [
+    {
+      "frontendId": "3310",
+      "title": "Remove Methods From Project",
+      "slug": "remove-methods-from-project",
+      "problemName": "3310-remove-methods-from-project",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-methods-from-project/",
+      "folderPath": "3310-remove-methods-from-project/",
+      "readmePath": "3310-remove-methods-from-project/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3310-remove-methods-from-project.py",
+          "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.py",
+          "sha": "e92390aa061f797f3583a7e0753c25e65001a476",
+          "lastSyncedAt": "2026-10-13T05:45:40.757Z"
+        }
+      ]
+    }
+  ]
+}
