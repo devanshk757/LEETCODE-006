@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-10-13T05:48:08.424Z",
+  "updatedAt": "2026-10-13T05:52:14.929Z",
   "problems": [
     {
       "frontendId": "55",
@@ -24,6 +24,26 @@
           "path": "0055-jump-game/0055-jump-game.py",
           "sha": "4acbb1ca2d0a45f5ca8fccf52963123ce057fb5d",
           "lastSyncedAt": "2026-10-13T05:35:15.772Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "324",
+      "title": "Wiggle Sort II",
+      "slug": "wiggle-sort-ii",
+      "problemName": "0324-wiggle-sort-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/wiggle-sort-ii/",
+      "folderPath": "0324-wiggle-sort-ii/",
+      "readmePath": "0324-wiggle-sort-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0324-wiggle-sort-ii.py",
+          "path": "0324-wiggle-sort-ii/0324-wiggle-sort-ii.py",
+          "sha": "9cee70ac8277ba1a51d8b03edb4d2b38c298e556",
+          "lastSyncedAt": "2026-10-13T05:52:14.929Z"
         }
       ]
     },
