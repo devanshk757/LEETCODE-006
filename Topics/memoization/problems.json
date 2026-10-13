@@ -5,8 +5,28 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-10-13T05:32:30.892Z",
+  "updatedAt": "2026-10-13T05:34:10.439Z",
   "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "0070-climbing-stairs/",
+      "readmePath": "0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0070-climbing-stairs.py",
+          "path": "0070-climbing-stairs/0070-climbing-stairs.py",
+          "sha": "1a71cbf572baf04cbb5a67b9eb24486b2d62e9f0",
+          "lastSyncedAt": "2026-10-13T05:34:10.439Z"
+        }
+      ]
+    },
     {
       "frontendId": "1137",
       "title": "N-th Tribonacci Number",
