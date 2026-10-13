@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-10-13T05:59:09.748Z",
+  "updatedAt": "2026-10-13T06:01:11.813Z",
   "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0067-add-binary.cpp",
+          "path": "0067-add-binary/0067-add-binary.cpp",
+          "sha": "8b700fccd4aaf60e46a54164d9a1d5394cc69dc0",
+          "lastSyncedAt": "2026-10-13T06:01:11.813Z"
+        }
+      ]
+    },
     {
       "frontendId": "657",
       "title": "Robot Return to Origin",
