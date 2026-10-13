@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-13T05:42:22.395Z",
+  "updatedAt": "2026-10-13T05:42:42.873Z",
   "problems": [
     {
       "frontendId": "55",
@@ -224,6 +224,26 @@
           "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.py",
           "sha": "121bc005ea73abf635a4856a35fb5587032f0f83",
           "lastSyncedAt": "2026-10-13T05:32:30.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1406-stone-game-iii.py",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.py",
+          "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
+          "lastSyncedAt": "2026-10-13T05:42:42.873Z"
         }
       ]
     },
