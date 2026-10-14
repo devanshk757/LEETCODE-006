@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-10-13T06:03:56.729Z",
+  "updatedAt": "2026-10-14T09:44:57.863Z",
   "problems": [
     {
       "frontendId": "27",
@@ -244,6 +244,26 @@
           "path": "0942-di-string-match/0942-di-string-match.py",
           "sha": "af1c2b80614769ddc67720ce624c1f1c87f47add",
           "lastSyncedAt": "2026-10-13T05:41:31.906Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "1768-merge-strings-alternately/",
+      "readmePath": "1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1768-merge-strings-alternately.py",
+          "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.py",
+          "sha": "2a2fdf26830fc8f5353dd5c51ee9e9150048dbb8",
+          "lastSyncedAt": "2026-10-14T09:44:57.863Z"
         }
       ]
     },
