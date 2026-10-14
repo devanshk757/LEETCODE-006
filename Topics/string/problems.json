@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-14T09:46:28.990Z",
+  "updatedAt": "2026-10-14T10:34:53.871Z",
   "problems": [
     {
       "frontendId": "14",
@@ -444,6 +444,26 @@
           "path": "1513-number-of-substrings-with-only-1s/1513-number-of-substrings-with-only-1s.cpp",
           "sha": "c0e1a7feab5f122d03631f01e94f9effdd4ed3f0",
           "lastSyncedAt": "2026-10-13T05:57:38.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "problemName": "1614-maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+      "folderPath": "1614-maximum-nesting-depth-of-the-parentheses/",
+      "readmePath": "1614-maximum-nesting-depth-of-the-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1614-maximum-nesting-depth-of-the-parentheses.py",
+          "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.py",
+          "sha": "02dd077159f212a714ee8ea5b245e9bf98f4dd07",
+          "lastSyncedAt": "2026-10-14T10:34:53.871Z"
         }
       ]
     },
