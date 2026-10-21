@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 146 | 97 | 44 | 5 |
+| 150 | 101 | 44 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 13 days | 28 |
+| 1 days | 13 days | 30 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-11-16 | 1 |
-| 2025-11-17 | 1 |
 | 2026-07-17 | 5 |
 | 2026-08-04 | 35 |
 | 2026-08-05 | 15 |
@@ -29,28 +27,30 @@ Contains topicwise list of solved problems.
 | 2026-10-01 | 2 |
 | 2026-10-08 | 18 |
 | 2026-10-12 | 1 |
+| 2026-10-14 | 3 |
+| 2026-10-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 56% |
-| Greedy | 56 | 38% |
-| String | 39 | 27% |
+| Array | 82 | 55% |
+| Greedy | 56 | 37% |
+| String | 43 | 29% |
+| Sorting | 35 | 23% |
 | Divide and Conquer | 34 | 23% |
 | Math | 34 | 23% |
-| Sorting | 34 | 23% |
-| Dynamic Programming | 23 | 16% |
-| Hash Table | 21 | 14% |
-| Two Pointers | 16 | 11% |
-| Heap (Priority Queue) | 11 | 8% |
+| Dynamic Programming | 23 | 15% |
+| Hash Table | 23 | 15% |
+| Two Pointers | 17 | 11% |
+| Heap (Priority Queue) | 11 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 82 |
+| [Array](Topics/array/) | 83 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
@@ -58,12 +58,12 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
-| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Cartesian Tree](Topics/cartesian-tree/) | 1 |
-| [Counting](Topics/counting/) | 6 |
+| [Counting](Topics/counting/) | 7 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 56 |
-| [Hash Table](Topics/hash-table/) | 20 |
+| [Hash Table](Topics/hash-table/) | 22 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -96,7 +96,7 @@ Contains topicwise list of solved problems.
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Polygons](Topics/polygons/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 9 |
-| [Queue](Topics/queue/) | 2 |
+| [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 8 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 2 |
@@ -105,13 +105,13 @@ Contains topicwise list of solved problems.
 | [Shell](Topics/shell/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 34 |
+| [Sorting](Topics/sorting/) | 35 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
-| [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 39 |
+| [Stack](Topics/stack/) | 4 |
+| [String](Topics/string/) | 44 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 16 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
