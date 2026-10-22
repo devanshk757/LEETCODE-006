@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-10-22T10:38:45.382Z",
+  "updatedAt": "2026-10-22T10:38:55.126Z",
   "problems": [
     {
       "frontendId": "21",
@@ -83,7 +83,7 @@
           "filename": "0142-linked-list-cycle-ii.cpp",
           "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp",
           "sha": "a7b5dc9165792c36b6ba558bc20845402362e8a7",
-          "lastSyncedAt": "2026-10-22T10:38:45.382Z"
+          "lastSyncedAt": "2026-10-22T10:38:55.126Z"
         }
       ]
     },
