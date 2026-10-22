@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-10-22T09:54:47.861Z",
+  "updatedAt": "2026-10-22T10:38:45.382Z",
   "problems": [
     {
       "frontendId": "27",
@@ -104,6 +104,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.cpp",
           "sha": "b9b50c489af96ab33465662e1a6edc1ed59896c9",
           "lastSyncedAt": "2026-10-22T09:54:47.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "problemName": "0142-linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "folderPath": "0142-linked-list-cycle-ii/",
+      "readmePath": "0142-linked-list-cycle-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0142-linked-list-cycle-ii.cpp",
+          "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp",
+          "sha": "a7b5dc9165792c36b6ba558bc20845402362e8a7",
+          "lastSyncedAt": "2026-10-22T10:38:45.382Z"
         }
       ]
     },
