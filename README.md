@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 150 | 101 | 44 | 5 |
+| 151 | 102 | 44 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 30 |
+| 2 days | 13 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-17 | 5 |
 | 2026-08-04 | 35 |
 | 2026-08-05 | 15 |
 | 2026-08-08 | 5 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-10-12 | 1 |
 | 2026-10-14 | 3 |
 | 2026-10-21 | 1 |
+| 2026-10-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 55% |
+| Array | 82 | 54% |
 | Greedy | 56 | 37% |
-| String | 43 | 29% |
+| String | 43 | 28% |
 | Sorting | 35 | 23% |
 | Divide and Conquer | 34 | 23% |
 | Math | 34 | 23% |
 | Dynamic Programming | 23 | 15% |
 | Hash Table | 23 | 15% |
-| Two Pointers | 17 | 11% |
+| Two Pointers | 18 | 12% |
 | Heap (Priority Queue) | 11 | 7% |
 
 ## Topics
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 3 |
+| [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -111,7 +111,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 44 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 17 |
+| [Two Pointers](Topics/two-pointers/) | 18 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
