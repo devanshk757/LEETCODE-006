@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 102 | 44 | 5 |
+| 152 | 103 | 44 | 5 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-10-12 | 1 |
 | 2026-10-14 | 3 |
 | 2026-10-21 | 1 |
-| 2026-10-22 | 1 |
+| 2026-10-22 | 2 |
 
 ## Top Tags
 
@@ -38,11 +38,11 @@ Contains topicwise list of solved problems.
 | Greedy | 56 | 37% |
 | String | 43 | 28% |
 | Sorting | 35 | 23% |
-| Divide and Conquer | 34 | 23% |
-| Math | 34 | 23% |
+| Divide and Conquer | 34 | 22% |
+| Math | 34 | 22% |
+| Hash Table | 24 | 16% |
 | Dynamic Programming | 23 | 15% |
-| Hash Table | 23 | 15% |
-| Two Pointers | 18 | 12% |
+| Two Pointers | 19 | 13% |
 | Heap (Priority Queue) | 11 | 7% |
 
 ## Topics
@@ -73,18 +73,19 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Euler's Theorem](Topics/eulers-theorem/) | 1 |
 | [Euler's Totient Function](Topics/eulers-totient-function/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 56 |
-| [Hash Table](Topics/hash-table/) | 22 |
+| [Hash Table](Topics/hash-table/) | 23 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 4 |
+| [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -111,7 +112,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 44 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
