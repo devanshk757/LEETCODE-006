@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 153 | 103 | 45 | 5 |
+| 155 | 104 | 46 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 13 days | 31 |
+| 1 days | 13 days | 32 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-04 | 35 |
 | 2026-08-05 | 15 |
 | 2026-08-08 | 5 |
 | 2026-09-07 | 38 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-10-14 | 3 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 3 |
+| 2026-10-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 54% |
-| Greedy | 56 | 37% |
-| String | 43 | 28% |
+| Array | 82 | 53% |
+| Greedy | 56 | 36% |
+| String | 44 | 28% |
 | Sorting | 35 | 23% |
 | Divide and Conquer | 34 | 22% |
 | Math | 34 | 22% |
-| Hash Table | 25 | 16% |
+| Hash Table | 26 | 17% |
 | Dynamic Programming | 23 | 15% |
 | Two Pointers | 20 | 13% |
 | Heap (Priority Queue) | 11 | 7% |
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Cartesian Tree](Topics/cartesian-tree/) | 1 |
-| [Counting](Topics/counting/) | 7 |
+| [Counting](Topics/counting/) | 8 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -79,13 +79,13 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 56 |
-| [Hash Table](Topics/hash-table/) | 24 |
+| [Hash Table](Topics/hash-table/) | 25 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 6 |
+| [Linked List](Topics/linked-list/) | 7 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -109,7 +109,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 35 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 44 |
+| [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
 | [Two Pointers](Topics/two-pointers/) | 20 |
