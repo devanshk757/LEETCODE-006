@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 155 | 104 | 46 | 5 |
+| 156 | 104 | 47 | 5 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-10-14 | 3 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 3 |
-| 2026-10-26 | 2 |
+| 2026-10-26 | 3 |
 
 ## Top Tags
 
@@ -37,12 +37,12 @@ Contains topicwise list of solved problems.
 | Array | 82 | 53% |
 | Greedy | 56 | 36% |
 | String | 44 | 28% |
-| Sorting | 35 | 23% |
+| Sorting | 35 | 22% |
 | Divide and Conquer | 34 | 22% |
 | Math | 34 | 22% |
 | Hash Table | 26 | 17% |
 | Dynamic Programming | 23 | 15% |
-| Two Pointers | 20 | 13% |
+| Two Pointers | 21 | 13% |
 | Heap (Priority Queue) | 11 | 7% |
 
 ## Topics
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -112,7 +112,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
