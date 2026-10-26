@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-10-22T10:38:55.126Z",
+  "updatedAt": "2026-10-26T10:02:32.222Z",
   "problems": [
     {
       "frontendId": "21",
@@ -104,6 +104,26 @@
           "path": "0148-sort-list/0148-sort-list.py",
           "sha": "788759cf150307bc9dbb0a8c48214b774db2d2e9",
           "lastSyncedAt": "2026-10-13T05:53:16.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "237",
+      "title": "Delete Node in a Linked List",
+      "slug": "delete-node-in-a-linked-list",
+      "problemName": "0237-delete-node-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+      "folderPath": "0237-delete-node-in-a-linked-list/",
+      "readmePath": "0237-delete-node-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0237-delete-node-in-a-linked-list.cpp",
+          "path": "0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.cpp",
+          "sha": "cfc84af6b77ac3ce28e40a92e53dcc53586eb411",
+          "lastSyncedAt": "2026-10-26T10:02:32.222Z"
         }
       ]
     },
