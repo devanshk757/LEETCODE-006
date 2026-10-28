@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 105 | 47 | 5 |
+| 158 | 106 | 47 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 13 days | 32 |
+| 1 days | 13 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-05 | 15 |
 | 2026-08-08 | 5 |
 | 2026-09-07 | 38 |
 | 2026-09-23 | 3 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-10-21 | 1 |
 | 2026-10-22 | 3 |
 | 2026-10-26 | 4 |
+| 2026-10-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 82 | 52% |
-| Greedy | 56 | 36% |
+| Greedy | 56 | 35% |
 | String | 44 | 28% |
 | Sorting | 35 | 22% |
 | Divide and Conquer | 34 | 22% |
 | Math | 34 | 22% |
-| Hash Table | 26 | 17% |
+| Hash Table | 26 | 16% |
 | Dynamic Programming | 23 | 15% |
-| Two Pointers | 21 | 13% |
+| Two Pointers | 22 | 14% |
 | Heap (Priority Queue) | 11 | 7% |
 
 ## Topics
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -101,18 +101,18 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 8 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 2 |
-| [Recursion](Topics/recursion/) | 4 |
+| [Recursion](Topics/recursion/) | 5 |
 | [Segment Tree](Topics/segment-tree/) | 3 |
 | [Shell](Topics/shell/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 35 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
-| [Stack](Topics/stack/) | 4 |
+| [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 21 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
