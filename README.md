@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 156 | 104 | 47 | 5 |
+| 157 | 105 | 47 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 32 |
+| 0 days | 13 days | 32 |
 
 | Date | Problems |
 | --- | ---: |
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-10-14 | 3 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 3 |
-| 2026-10-26 | 3 |
+| 2026-10-26 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 53% |
+| Array | 82 | 52% |
 | Greedy | 56 | 36% |
 | String | 44 | 28% |
 | Sorting | 35 | 22% |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 8 |
+| [Linked List](Topics/linked-list/) | 9 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -101,7 +101,7 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 8 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 2 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Segment Tree](Topics/segment-tree/) | 3 |
 | [Shell](Topics/shell/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
