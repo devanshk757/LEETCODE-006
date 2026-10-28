@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-10-28T10:09:19.911Z",
+  "updatedAt": "2026-10-28T10:34:33.394Z",
   "problems": [
     {
       "frontendId": "19",
@@ -152,6 +152,26 @@
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.cpp",
           "sha": "fca8c23aee4766d2d89cc2071540c6dac523d713",
           "lastSyncedAt": "2026-10-26T10:40:46.376Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "0234-palindrome-linked-list/",
+      "readmePath": "0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0234-palindrome-linked-list.cpp",
+          "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
+          "sha": "88d7a4e311924c0ec3aa99927bc86c6b6088939c",
+          "lastSyncedAt": "2026-10-28T10:34:33.394Z"
         }
       ]
     },
