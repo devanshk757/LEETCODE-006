@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-10-28T10:34:51.316Z",
+  "updatedAt": "2026-11-19T10:04:56.476Z",
   "problems": [
     {
       "frontendId": "19",
@@ -52,6 +52,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
           "sha": "195bf59584e40eff532753600882e924651c7d8d",
           "lastSyncedAt": "2026-10-13T05:42:09.801Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "82",
+      "title": "Remove Duplicates from Sorted List II",
+      "slug": "remove-duplicates-from-sorted-list-ii",
+      "problemName": "0082-remove-duplicates-from-sorted-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+      "folderPath": "0082-remove-duplicates-from-sorted-list-ii/",
+      "readmePath": "0082-remove-duplicates-from-sorted-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0082-remove-duplicates-from-sorted-list-ii.cpp",
+          "path": "0082-remove-duplicates-from-sorted-list-ii/0082-remove-duplicates-from-sorted-list-ii.cpp",
+          "sha": "08a44c99e66e9769bc616b511bbb972a0bbbecda",
+          "lastSyncedAt": "2026-11-19T10:04:56.476Z"
         }
       ]
     },
