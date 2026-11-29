@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-29T08:15:28.995Z",
+  "updatedAt": "2026-11-29T08:17:04.279Z",
   "problems": [
     {
       "frontendId": "35",
@@ -83,7 +83,7 @@
           "filename": "2389-longest-subsequence-with-limited-sum.py",
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.py",
           "sha": "0a1ebe935bb03e9ad17a6ba95a254f31595b84b2",
-          "lastSyncedAt": "2026-10-13T05:37:02.749Z"
+          "lastSyncedAt": "2026-11-29T08:17:04.279Z"
         }
       ]
     },
