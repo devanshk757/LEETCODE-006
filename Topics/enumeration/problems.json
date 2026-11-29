@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-11-29T08:24:25.362Z",
+  "updatedAt": "2026-11-29T08:35:12.059Z",
   "problems": [
     {
       "frontendId": "2259",
@@ -43,7 +43,7 @@
           "filename": "3234-count-the-number-of-substrings-with-dominant-ones.cpp",
           "path": "3234-count-the-number-of-substrings-with-dominant-ones/3234-count-the-number-of-substrings-with-dominant-ones.cpp",
           "sha": "8bf715aa1ba66f034cb98edc7a8b3109c75593a0",
-          "lastSyncedAt": "2026-10-13T05:57:45.576Z"
+          "lastSyncedAt": "2026-11-29T08:35:12.059Z"
         }
       ]
     },
