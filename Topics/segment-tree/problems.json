@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-11-29T08:28:26.943Z",
+  "updatedAt": "2026-11-29T08:28:42.218Z",
   "problems": [
     {
       "frontendId": "307",
@@ -43,7 +43,7 @@
           "filename": "3719-longest-balanced-subarray-i.py",
           "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.py",
           "sha": "637268190ef738f0293840531521a74020ac151a",
-          "lastSyncedAt": "2026-10-13T05:46:37.386Z"
+          "lastSyncedAt": "2026-11-29T08:28:42.218Z"
         }
       ]
     },
