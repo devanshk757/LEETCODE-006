@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:22:58.440Z",
+  "updatedAt": "2026-11-29T08:23:28.714Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1303,7 +1303,7 @@
           "filename": "2656-maximum-sum-with-exactly-k-elements.py",
           "path": "2656-maximum-sum-with-exactly-k-elements/2656-maximum-sum-with-exactly-k-elements.py",
           "sha": "f75170e4809c6e1a1dfa8ad2008200eacdf41c7c",
-          "lastSyncedAt": "2026-10-13T05:37:46.970Z"
+          "lastSyncedAt": "2026-11-29T08:23:28.714Z"
         }
       ]
     },
