@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:31:10.559Z",
+  "updatedAt": "2026-11-29T08:31:25.985Z",
   "problems": [
     {
       "frontendId": "53",
@@ -363,7 +363,7 @@
           "filename": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees.py",
           "path": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/0558-logical-or-of-two-binary-grids-represented-as-quad-trees.py",
           "sha": "ec97acb5313f7a2394d1c843e453e74193a715cf",
-          "lastSyncedAt": "2026-10-13T05:50:33.228Z"
+          "lastSyncedAt": "2026-11-29T08:31:25.985Z"
         }
       ]
     },
