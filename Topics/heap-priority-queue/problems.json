@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-29T08:26:53.433Z",
+  "updatedAt": "2026-11-29T08:29:05.594Z",
   "problems": [
     {
       "frontendId": "215",
@@ -163,7 +163,7 @@
           "filename": "2343-query-kth-smallest-trimmed-number.py",
           "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.py",
           "sha": "19e7cdee3cb8418079609e3ce27da9da1ecd01cd",
-          "lastSyncedAt": "2026-10-13T05:47:11.397Z"
+          "lastSyncedAt": "2026-11-29T08:29:05.594Z"
         }
       ]
     },
