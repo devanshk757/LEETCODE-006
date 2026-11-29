@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-29T08:22:07.140Z",
+  "updatedAt": "2026-11-29T08:23:45.578Z",
   "problems": [
     {
       "frontendId": "53",
@@ -403,7 +403,7 @@
           "filename": "2900-longest-unequal-adjacent-groups-subsequence-i.py",
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.py",
           "sha": "500b776fb982fc12344e012377a182bfc20f3705",
-          "lastSyncedAt": "2026-10-13T05:38:11.300Z"
+          "lastSyncedAt": "2026-11-29T08:23:45.578Z"
         }
       ]
     },
