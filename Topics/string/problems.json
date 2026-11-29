@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:35:12.059Z",
+  "updatedAt": "2026-11-29T08:35:23.362Z",
   "problems": [
     {
       "frontendId": "14",
@@ -843,7 +843,7 @@
           "filename": "3228-maximum-number-of-operations-to-move-ones-to-the-end.cpp",
           "path": "3228-maximum-number-of-operations-to-move-ones-to-the-end/3228-maximum-number-of-operations-to-move-ones-to-the-end.cpp",
           "sha": "652f4de1cd0d9fd3f6ec14c9adb6d3fbc27dbfb1",
-          "lastSyncedAt": "2026-10-13T05:58:03.909Z"
+          "lastSyncedAt": "2026-11-29T08:35:23.362Z"
         }
       ]
     },
