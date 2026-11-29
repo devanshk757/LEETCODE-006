@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:21:37.491Z",
+  "updatedAt": "2026-11-29T08:21:43.246Z",
   "problems": [
     {
       "frontendId": "1",
@@ -903,7 +903,7 @@
           "filename": "1431-kids-with-the-greatest-number-of-candies.cpp",
           "path": "1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.cpp",
           "sha": "7b973bc89d04658a37a78cd9c8c14a64ab799e48",
-          "lastSyncedAt": "2026-11-29T08:15:45.376Z"
+          "lastSyncedAt": "2026-11-29T08:21:43.246Z"
         }
       ]
     },
