@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:33:53.233Z",
+  "updatedAt": "2026-11-29T08:34:06.424Z",
   "problems": [
     {
       "frontendId": "53",
@@ -183,7 +183,7 @@
           "filename": "0191-number-of-1-bits.py",
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.py",
           "sha": "06b6520581b7fffd7a7cf70185314b01c29962d9",
-          "lastSyncedAt": "2026-10-13T05:55:33.888Z"
+          "lastSyncedAt": "2026-11-29T08:34:06.424Z"
         }
       ]
     },
