@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:33:24.291Z",
+  "updatedAt": "2026-11-29T08:33:35.184Z",
   "problems": [
     {
       "frontendId": "53",
@@ -43,7 +43,7 @@
           "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
           "sha": "8ebf209f02498343bef49ea04b8c4b5454a0cbfa",
-          "lastSyncedAt": "2026-10-13T05:54:55.692Z"
+          "lastSyncedAt": "2026-11-29T08:33:35.184Z"
         }
       ]
     },
