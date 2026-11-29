@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-29T08:20:39.536Z",
+  "updatedAt": "2026-11-29T08:20:53.039Z",
   "problems": [
     {
       "frontendId": "53",
@@ -223,7 +223,7 @@
           "filename": "0746-min-cost-climbing-stairs.py",
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
           "sha": "540b8067c966bbf026cb0c093266815bac8ff69d",
-          "lastSyncedAt": "2026-11-29T08:14:52.458Z"
+          "lastSyncedAt": "2026-11-29T08:20:53.039Z"
         }
       ]
     },
