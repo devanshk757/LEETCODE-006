@@ -5,7 +5,7 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-11-29T08:29:31.959Z",
+  "updatedAt": "2026-11-29T08:30:01.495Z",
   "problems": [
     {
       "frontendId": "215",
@@ -83,7 +83,7 @@
           "filename": "0973-k-closest-points-to-origin.py",
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.py",
           "sha": "a37741d92846683bd71db43ef52ed7580a711ae9",
-          "lastSyncedAt": "2026-10-13T05:48:32.796Z"
+          "lastSyncedAt": "2026-11-29T08:30:01.495Z"
         }
       ]
     },
