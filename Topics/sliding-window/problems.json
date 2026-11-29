@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-10-13T06:00:18.059Z",
+  "updatedAt": "2026-11-29T08:31:40.621Z",
   "problems": [
     {
       "frontendId": "395",
@@ -23,7 +23,7 @@
           "filename": "0395-longest-substring-with-at-least-k-repeating-characters.py",
           "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.py",
           "sha": "bc28d90ae6b51612a7d2b84c6dac36905bbd54dc",
-          "lastSyncedAt": "2026-10-13T05:51:00.261Z"
+          "lastSyncedAt": "2026-11-29T08:31:40.621Z"
         }
       ]
     },
