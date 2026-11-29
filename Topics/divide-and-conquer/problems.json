@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:29:21.345Z",
+  "updatedAt": "2026-11-29T08:29:31.959Z",
   "problems": [
     {
       "frontendId": "53",
@@ -523,7 +523,7 @@
           "filename": "1738-find-kth-largest-xor-coordinate-value.py",
           "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.py",
           "sha": "bed66517aa91527fc13e09aa7b1441b3e18a5804",
-          "lastSyncedAt": "2026-10-13T05:47:49.069Z"
+          "lastSyncedAt": "2026-11-29T08:29:31.959Z"
         }
       ]
     },
