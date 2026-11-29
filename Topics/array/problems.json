@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:25:23.184Z",
+  "updatedAt": "2026-11-29T08:25:26.997Z",
   "problems": [
     {
       "frontendId": "1",
@@ -803,7 +803,7 @@
           "filename": "1005-maximize-sum-of-array-after-k-negations.py",
           "path": "1005-maximize-sum-of-array-after-k-negations/1005-maximize-sum-of-array-after-k-negations.py",
           "sha": "71212c726cf9fec4075c1c1f225b61f39ff18247",
-          "lastSyncedAt": "2026-10-13T05:41:01.292Z"
+          "lastSyncedAt": "2026-11-29T08:25:26.997Z"
         }
       ]
     },
