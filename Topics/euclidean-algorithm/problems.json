@@ -5,7 +5,7 @@
     "name": "Euclidean Algorithm",
     "tagId": "89463"
   },
-  "updatedAt": "2026-10-13T05:58:15.268Z",
+  "updatedAt": "2026-11-29T08:35:29.920Z",
   "problems": [
     {
       "frontendId": "2654",
@@ -23,7 +23,7 @@
           "filename": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.cpp",
           "path": "2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.cpp",
           "sha": "1e12de3cdb1f01683a08fadf386501bc1f7f9546",
-          "lastSyncedAt": "2026-10-13T05:58:15.268Z"
+          "lastSyncedAt": "2026-11-29T08:35:29.920Z"
         }
       ]
     }
