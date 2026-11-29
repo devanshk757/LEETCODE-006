@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 106 | 47 | 5 |
+| 161 | 107 | 49 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 13 days | 33 |
+| 0 days | 13 days | 34 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-08 | 5 |
 | 2026-09-07 | 38 |
 | 2026-09-23 | 3 |
 | 2026-09-24 | 1 |
@@ -24,26 +23,27 @@ Contains topicwise list of solved problems.
 | 2026-10-01 | 2 |
 | 2026-10-08 | 18 |
 | 2026-10-12 | 1 |
-| 2026-10-14 | 3 |
+| 2026-10-14 | 4 |
 | 2026-10-21 | 1 |
 | 2026-10-22 | 3 |
 | 2026-10-26 | 4 |
 | 2026-10-28 | 1 |
+| 2026-11-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 52% |
+| Array | 83 | 52% |
 | Greedy | 56 | 35% |
-| String | 44 | 28% |
+| String | 45 | 28% |
 | Sorting | 35 | 22% |
-| Divide and Conquer | 34 | 22% |
-| Math | 34 | 22% |
+| Divide and Conquer | 34 | 21% |
+| Math | 34 | 21% |
 | Hash Table | 26 | 16% |
-| Dynamic Programming | 23 | 15% |
-| Two Pointers | 22 | 14% |
-| Heap (Priority Queue) | 11 | 7% |
+| Dynamic Programming | 23 | 14% |
+| Two Pointers | 23 | 14% |
+| Linked List | 12 | 7% |
 
 ## Topics
 
@@ -79,13 +79,13 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 56 |
-| [Hash Table](Topics/hash-table/) | 25 |
+| [Hash Table](Topics/hash-table/) | 26 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 4 |
@@ -101,7 +101,7 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 8 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 2 |
-| [Recursion](Topics/recursion/) | 5 |
+| [Recursion](Topics/recursion/) | 6 |
 | [Segment Tree](Topics/segment-tree/) | 3 |
 | [Shell](Topics/shell/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
@@ -112,7 +112,8 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 9 |
-| [Two Pointers](Topics/two-pointers/) | 22 |
+| [Trie](Topics/trie/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 23 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
