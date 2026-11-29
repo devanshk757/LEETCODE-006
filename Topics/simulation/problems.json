@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-29T08:19:35.873Z",
+  "updatedAt": "2026-11-29T08:20:06.294Z",
   "problems": [
     {
       "frontendId": "67",
@@ -63,7 +63,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.py",
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.py",
           "sha": "538c115e3bcfe1c0546aa679d5a1705b5aa12279",
-          "lastSyncedAt": "2026-11-29T08:14:07.984Z"
+          "lastSyncedAt": "2026-11-29T08:20:06.294Z"
         }
       ]
     },
