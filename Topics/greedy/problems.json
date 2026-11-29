@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-29T08:16:16.543Z",
+  "updatedAt": "2026-11-29T08:16:21.492Z",
   "problems": [
     {
       "frontendId": "55",
@@ -483,7 +483,7 @@
           "filename": "2037-minimum-number-of-moves-to-seat-everyone.py",
           "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.py",
           "sha": "7ffc6c38f90d153018b42b5954ffa42404adc7ae",
-          "lastSyncedAt": "2026-10-13T05:36:08.001Z"
+          "lastSyncedAt": "2026-11-29T08:16:21.492Z"
         }
       ]
     },
