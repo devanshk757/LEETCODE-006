@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:32:48.374Z",
+  "updatedAt": "2026-11-29T08:33:24.291Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0106-construct-binary-tree-from-inorder-and-postorder-traversal.py",
           "path": "0106-construct-binary-tree-from-inorder-and-postorder-traversal/0106-construct-binary-tree-from-inorder-and-postorder-traversal.py",
           "sha": "8f983d8267d29eb7adb76e0b6df3d563d5e80b97",
-          "lastSyncedAt": "2026-10-13T05:53:45.942Z"
+          "lastSyncedAt": "2026-11-29T08:33:24.291Z"
         }
       ]
     },
