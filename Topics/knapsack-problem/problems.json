@@ -5,7 +5,7 @@
     "name": "Knapsack Problem",
     "tagId": "74909"
   },
-  "updatedAt": "2026-10-13T05:58:36.774Z",
+  "updatedAt": "2026-11-29T08:35:43.131Z",
   "problems": [
     {
       "frontendId": "474",
@@ -23,7 +23,7 @@
           "filename": "0474-ones-and-zeroes.cpp",
           "path": "0474-ones-and-zeroes/0474-ones-and-zeroes.cpp",
           "sha": "965b650499c2467412dacca82fca0e632c361492",
-          "lastSyncedAt": "2026-10-13T05:58:36.774Z"
+          "lastSyncedAt": "2026-11-29T08:35:43.131Z"
         }
       ]
     }
