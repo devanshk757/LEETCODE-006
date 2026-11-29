@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-29T08:17:49.218Z",
+  "updatedAt": "2026-11-29T08:18:04.578Z",
   "problems": [
     {
       "frontendId": "19",
@@ -23,7 +23,7 @@
           "filename": "0019-remove-nth-node-from-end-of-list.cpp",
           "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp",
           "sha": "1ac565eb97dd6a67b923925c0eccb75b169ee544",
-          "lastSyncedAt": "2026-11-29T08:12:19.332Z"
+          "lastSyncedAt": "2026-11-29T08:18:04.578Z"
         }
       ]
     },
