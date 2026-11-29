@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:35:01.246Z",
+  "updatedAt": "2026-11-29T08:35:04.949Z",
   "problems": [
     {
       "frontendId": "1",
@@ -923,7 +923,7 @@
           "filename": "1437-check-if-all-1s-are-at-least-length-k-places-away.cpp",
           "path": "1437-check-if-all-1s-are-at-least-length-k-places-away/1437-check-if-all-1s-are-at-least-length-k-places-away.cpp",
           "sha": "a4269210ba232dae678bd97b789a997c457babba",
-          "lastSyncedAt": "2026-10-13T05:57:32.472Z"
+          "lastSyncedAt": "2026-11-29T08:35:04.949Z"
         }
       ]
     },
