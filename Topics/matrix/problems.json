@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-10-13T05:57:53.663Z",
+  "updatedAt": "2026-11-29T08:27:30.206Z",
   "problems": [
     {
       "frontendId": "240",
@@ -103,7 +103,7 @@
           "filename": "3402-minimum-operations-to-make-columns-strictly-increasing.py",
           "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.py",
           "sha": "0874aa6cebeabe224a1476dbb32aa5136c0fcfec",
-          "lastSyncedAt": "2026-10-13T05:44:33.286Z"
+          "lastSyncedAt": "2026-11-29T08:27:30.206Z"
         }
       ]
     },
