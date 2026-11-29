@@ -5,7 +5,7 @@
     "name": "Zero-Sum Game",
     "tagId": "122082"
   },
-  "updatedAt": "2026-10-13T05:43:03.052Z",
+  "updatedAt": "2026-11-29T08:26:21.564Z",
   "problems": [
     {
       "frontendId": "877",
@@ -43,7 +43,7 @@
           "filename": "1406-stone-game-iii.py",
           "path": "1406-stone-game-iii/1406-stone-game-iii.py",
           "sha": "4e4731721c8a8e092fff7f39b947f6622f312142",
-          "lastSyncedAt": "2026-10-13T05:42:42.873Z"
+          "lastSyncedAt": "2026-11-29T08:26:21.564Z"
         }
       ]
     }
