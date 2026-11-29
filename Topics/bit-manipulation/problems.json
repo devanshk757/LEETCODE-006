@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-29T08:29:31.959Z",
+  "updatedAt": "2026-11-29T08:33:53.233Z",
   "problems": [
     {
       "frontendId": "67",
@@ -183,7 +183,7 @@
           "filename": "1763-longest-nice-substring.py",
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.py",
           "sha": "060fbbfc45e232dc35ff073560ede5eb2e32b8d4",
-          "lastSyncedAt": "2026-10-13T05:55:19.248Z"
+          "lastSyncedAt": "2026-11-29T08:33:53.233Z"
         }
       ]
     },
