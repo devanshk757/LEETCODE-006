@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:22:07.140Z",
+  "updatedAt": "2026-11-29T08:22:28.855Z",
   "problems": [
     {
       "frontendId": "14",
@@ -663,7 +663,7 @@
           "filename": "2027-minimum-moves-to-convert-string.py",
           "path": "2027-minimum-moves-to-convert-string/2027-minimum-moves-to-convert-string.py",
           "sha": "c8713c3d0d1d0f134faf6eee02757122771c351a",
-          "lastSyncedAt": "2026-11-29T08:16:30.277Z"
+          "lastSyncedAt": "2026-11-29T08:22:28.855Z"
         }
       ]
     },
