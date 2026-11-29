@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-10-26T09:41:56.877Z",
+  "updatedAt": "2026-11-29T08:12:25.278Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0383-ransom-note.py",
           "path": "0383-ransom-note/0383-ransom-note.py",
           "sha": "d7d9f7d6d0edf37f37faf7930e6e432f8f77b3bb",
-          "lastSyncedAt": "2026-10-26T09:41:56.877Z"
+          "lastSyncedAt": "2026-11-29T08:12:25.278Z"
         }
       ]
     },
