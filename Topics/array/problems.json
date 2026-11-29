@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:34:37.103Z",
+  "updatedAt": "2026-11-29T08:34:43.941Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0088-merge-sorted-array.py",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "e0d4dc6bee6e7f96cfad8e42abfd1b0131bde47e",
-          "lastSyncedAt": "2026-10-13T05:56:31.027Z"
+          "lastSyncedAt": "2026-11-29T08:34:43.941Z"
         }
       ]
     },
