@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T08:13:34.130Z",
+  "updatedAt": "2026-11-29T08:15:28.995Z",
   "problems": [
     {
       "frontendId": "88",
@@ -183,7 +183,7 @@
           "filename": "0349-intersection-of-two-arrays.cpp",
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp",
           "sha": "1d6bb32e6d22fa77a65c4c48c9f31abd1de0d733",
-          "lastSyncedAt": "2026-10-13T05:34:35.629Z"
+          "lastSyncedAt": "2026-11-29T08:15:28.995Z"
         }
       ]
     },
