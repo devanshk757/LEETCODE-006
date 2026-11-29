@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-29T08:26:00.906Z",
+  "updatedAt": "2026-11-29T08:26:08.608Z",
   "problems": [
     {
       "frontendId": "19",
@@ -443,7 +443,7 @@
           "filename": "3302-find-the-lexicographically-smallest-valid-sequence.py",
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.py",
           "sha": "dff6ae835097407e6bcac6ec00be24a9bb64ac57",
-          "lastSyncedAt": "2026-10-13T05:42:22.395Z"
+          "lastSyncedAt": "2026-11-29T08:26:08.608Z"
         }
       ]
     },
