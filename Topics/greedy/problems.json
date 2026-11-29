@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-29T08:25:17.603Z",
+  "updatedAt": "2026-11-29T08:25:23.184Z",
   "problems": [
     {
       "frontendId": "55",
@@ -243,7 +243,7 @@
           "filename": "1013-partition-array-into-three-parts-with-equal-sum.py",
           "path": "1013-partition-array-into-three-parts-with-equal-sum/1013-partition-array-into-three-parts-with-equal-sum.py",
           "sha": "2d8e14d4db1579cd17ce91134595b4d9b8ce429c",
-          "lastSyncedAt": "2026-10-13T05:40:53.508Z"
+          "lastSyncedAt": "2026-11-29T08:25:23.184Z"
         }
       ]
     },
