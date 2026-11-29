@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-11-29T08:13:06.500Z",
+  "updatedAt": "2026-11-29T08:18:46.822Z",
   "problems": [
     {
       "frontendId": "1021",
@@ -23,7 +23,7 @@
           "filename": "1021-remove-outermost-parentheses.py",
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
           "sha": "517e2b9e02c66cf891eb0a42339b6ac28d2b68d6",
-          "lastSyncedAt": "2026-11-29T08:13:00.289Z"
+          "lastSyncedAt": "2026-11-29T08:18:46.822Z"
         }
       ]
     },
