@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-29T08:28:16.628Z",
+  "updatedAt": "2026-11-29T08:28:26.943Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1623,7 +1623,7 @@
           "filename": "3737-count-subarrays-with-majority-element-i.py",
           "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.py",
           "sha": "fea10000210e4e51548c18fd887173fa6c519759",
-          "lastSyncedAt": "2026-10-13T05:46:14.758Z"
+          "lastSyncedAt": "2026-11-29T08:28:26.943Z"
         }
       ]
     },
