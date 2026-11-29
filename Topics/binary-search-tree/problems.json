@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-11-29T08:29:47.824Z",
+  "updatedAt": "2026-11-29T08:33:12.957Z",
   "problems": [
     {
       "frontendId": "108",
@@ -43,7 +43,7 @@
           "filename": "0109-convert-sorted-list-to-binary-search-tree.py",
           "path": "0109-convert-sorted-list-to-binary-search-tree/0109-convert-sorted-list-to-binary-search-tree.py",
           "sha": "5c650bef4d33e3b5d5679d60aa978b0fd464365e",
-          "lastSyncedAt": "2026-10-13T05:53:29.978Z"
+          "lastSyncedAt": "2026-11-29T08:33:12.957Z"
         }
       ]
     },
