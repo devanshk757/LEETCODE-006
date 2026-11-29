@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T08:12:04.361Z",
+  "updatedAt": "2026-11-29T08:12:11.752Z",
   "problems": [
     {
       "frontendId": "21",
@@ -23,7 +23,7 @@
           "filename": "0021-merge-two-sorted-lists.cpp",
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp",
           "sha": "7be44991736c7a339f665710d5e687b5822a49af",
-          "lastSyncedAt": "2026-10-28T10:09:19.911Z"
+          "lastSyncedAt": "2026-11-29T08:12:11.752Z"
         },
         {
           "language": "Python3",
