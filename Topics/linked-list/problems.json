@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-29T08:18:04.578Z",
+  "updatedAt": "2026-11-29T08:18:08.499Z",
   "problems": [
     {
       "frontendId": "19",
@@ -231,7 +231,7 @@
           "filename": "0237-delete-node-in-a-linked-list.cpp",
           "path": "0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.cpp",
           "sha": "cfc84af6b77ac3ce28e40a92e53dcc53586eb411",
-          "lastSyncedAt": "2026-11-29T08:12:23.177Z"
+          "lastSyncedAt": "2026-11-29T08:18:08.499Z"
         }
       ]
     },
