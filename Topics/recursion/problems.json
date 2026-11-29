@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T08:17:57.384Z",
+  "updatedAt": "2026-11-29T08:18:01.076Z",
   "problems": [
     {
       "frontendId": "21",
@@ -71,7 +71,7 @@
           "filename": "0206-reverse-linked-list.cpp",
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.cpp",
           "sha": "fca8c23aee4766d2d89cc2071540c6dac523d713",
-          "lastSyncedAt": "2026-11-29T08:12:15.303Z"
+          "lastSyncedAt": "2026-11-29T08:18:01.076Z"
         }
       ]
     },
