@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-10-13T05:59:53.264Z",
+  "updatedAt": "2026-11-29T08:28:08.935Z",
   "problems": [
     {
       "frontendId": "3310",
@@ -23,7 +23,7 @@
           "filename": "3310-remove-methods-from-project.py",
           "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.py",
           "sha": "e92390aa061f797f3583a7e0753c25e65001a476",
-          "lastSyncedAt": "2026-10-13T05:45:40.757Z"
+          "lastSyncedAt": "2026-11-29T08:28:08.935Z"
         }
       ]
     },
