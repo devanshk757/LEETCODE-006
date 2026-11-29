@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T08:18:01.076Z",
+  "updatedAt": "2026-11-29T08:36:10.312Z",
   "problems": [
     {
       "frontendId": "21",
@@ -131,7 +131,7 @@
           "filename": "1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
           "path": "1611-minimum-one-bit-operations-to-make-integers-zero/1611-minimum-one-bit-operations-to-make-integers-zero.cpp",
           "sha": "4faa1d6d1fd98adf257369be67468f866403acf4",
-          "lastSyncedAt": "2026-10-13T05:59:18.766Z"
+          "lastSyncedAt": "2026-11-29T08:36:10.312Z"
         }
       ]
     }
