@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-11-29T08:36:10.312Z",
+  "updatedAt": "2026-11-29T08:37:29.117Z",
   "problems": [
     {
       "frontendId": "70",
@@ -43,7 +43,7 @@
           "filename": "0509-fibonacci-number.cpp",
           "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
           "sha": "7eb08bd86f92df804a9e640ce6715c6a1f79be54",
-          "lastSyncedAt": "2026-10-13T06:01:23.376Z"
+          "lastSyncedAt": "2026-11-29T08:37:29.117Z"
         }
       ]
     },
