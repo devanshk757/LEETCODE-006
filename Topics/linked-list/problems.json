@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-29T08:12:11.752Z",
+  "updatedAt": "2026-11-29T08:12:15.303Z",
   "problems": [
     {
       "frontendId": "19",
@@ -191,7 +191,7 @@
           "filename": "0206-reverse-linked-list.cpp",
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.cpp",
           "sha": "fca8c23aee4766d2d89cc2071540c6dac523d713",
-          "lastSyncedAt": "2026-10-26T10:40:46.376Z"
+          "lastSyncedAt": "2026-11-29T08:12:15.303Z"
         }
       ]
     },
