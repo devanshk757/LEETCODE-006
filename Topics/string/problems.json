@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:24:09.032Z",
+  "updatedAt": "2026-11-29T08:24:38.616Z",
   "problems": [
     {
       "frontendId": "14",
@@ -623,7 +623,7 @@
           "filename": "1974-minimum-time-to-type-word-using-special-typewriter.py",
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.py",
           "sha": "66e6cfaac1752da50abb733025308745cff5b6d4",
-          "lastSyncedAt": "2026-10-13T05:39:36.295Z"
+          "lastSyncedAt": "2026-11-29T08:24:38.616Z"
         }
       ]
     },
