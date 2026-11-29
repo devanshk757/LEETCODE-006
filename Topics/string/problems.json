@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:20:57.288Z",
+  "updatedAt": "2026-11-29T08:22:07.140Z",
   "problems": [
     {
       "frontendId": "14",
@@ -383,7 +383,7 @@
           "filename": "0940-distinct-subsequences-ii.py",
           "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.py",
           "sha": "8c569d5dbe83ca3fdf98a704323830d233bcb55a",
-          "lastSyncedAt": "2026-11-29T08:16:11.980Z"
+          "lastSyncedAt": "2026-11-29T08:22:07.140Z"
         }
       ]
     },
