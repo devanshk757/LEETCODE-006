@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-11-29T08:26:21.564Z",
+  "updatedAt": "2026-11-29T08:26:33.019Z",
   "problems": [
     {
       "frontendId": "877",
@@ -23,7 +23,7 @@
           "filename": "0877-stone-game.py",
           "path": "0877-stone-game/0877-stone-game.py",
           "sha": "ef177d7ae2dc51eec94c7efb758510dca27cabe4",
-          "lastSyncedAt": "2026-10-13T05:43:03.052Z"
+          "lastSyncedAt": "2026-11-29T08:26:33.019Z"
         }
       ]
     },
