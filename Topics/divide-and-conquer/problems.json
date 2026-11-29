@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:31:25.985Z",
+  "updatedAt": "2026-11-29T08:31:30.699Z",
   "problems": [
     {
       "frontendId": "53",
@@ -343,7 +343,7 @@
           "filename": "0427-construct-quad-tree.py",
           "path": "0427-construct-quad-tree/0427-construct-quad-tree.py",
           "sha": "9e67553cb2ee7b838265c9d3f9eea19ba0d318f5",
-          "lastSyncedAt": "2026-10-13T05:50:42.665Z"
+          "lastSyncedAt": "2026-11-29T08:31:30.699Z"
         }
       ]
     },
