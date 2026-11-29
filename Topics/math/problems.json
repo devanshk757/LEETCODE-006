@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T08:22:02.903Z",
+  "updatedAt": "2026-11-29T08:22:05.142Z",
   "problems": [
     {
       "frontendId": "9",
@@ -343,7 +343,7 @@
           "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
           "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
           "sha": "c6aae76ce595c198359323bffceb749c9f6a519c",
-          "lastSyncedAt": "2026-11-29T08:16:09.456Z"
+          "lastSyncedAt": "2026-11-29T08:22:05.142Z"
         }
       ]
     },
