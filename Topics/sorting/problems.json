@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-29T08:22:58.440Z",
+  "updatedAt": "2026-11-29T08:23:13.968Z",
   "problems": [
     {
       "frontendId": "88",
@@ -543,7 +543,7 @@
           "filename": "2578-split-with-minimum-sum.py",
           "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.py",
           "sha": "455a516f89b173660240aac448561a4e8cfd6f3f",
-          "lastSyncedAt": "2026-11-29T08:17:18.855Z"
+          "lastSyncedAt": "2026-11-29T08:23:13.968Z"
         }
       ]
     },
