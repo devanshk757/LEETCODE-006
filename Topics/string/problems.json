@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T08:35:43.131Z",
+  "updatedAt": "2026-11-29T08:37:08.883Z",
   "problems": [
     {
       "frontendId": "14",
@@ -303,7 +303,7 @@
           "filename": "0504-base-7.cpp",
           "path": "0504-base-7/0504-base-7.cpp",
           "sha": "273839d7635f78a5bc15ae9abc8a171f2da808d7",
-          "lastSyncedAt": "2026-10-13T06:00:47.540Z"
+          "lastSyncedAt": "2026-11-29T08:37:08.883Z"
         }
       ]
     },
