@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-29T08:31:10.559Z",
+  "updatedAt": "2026-11-29T08:35:54.578Z",
   "problems": [
     {
       "frontendId": "234",
@@ -103,7 +103,7 @@
           "filename": "3542-minimum-operations-to-convert-all-elements-to-zero.cpp",
           "path": "3542-minimum-operations-to-convert-all-elements-to-zero/3542-minimum-operations-to-convert-all-elements-to-zero.cpp",
           "sha": "f0962eb270c016b707c717cb463224d8a1019e1a",
-          "lastSyncedAt": "2026-10-13T05:58:54.179Z"
+          "lastSyncedAt": "2026-11-29T08:35:54.578Z"
         }
       ]
     }
