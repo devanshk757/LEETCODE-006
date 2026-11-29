@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-29T08:34:06.424Z",
+  "updatedAt": "2026-11-29T08:34:10.056Z",
   "problems": [
     {
       "frontendId": "53",
@@ -163,7 +163,7 @@
           "filename": "0190-reverse-bits.py",
           "path": "0190-reverse-bits/0190-reverse-bits.py",
           "sha": "9039e02fd40db3ab54e17bfe114e863bd15595db",
-          "lastSyncedAt": "2026-10-13T05:55:41.479Z"
+          "lastSyncedAt": "2026-11-29T08:34:10.056Z"
         }
       ]
     },
