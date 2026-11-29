@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-29T08:14:52.458Z",
+  "updatedAt": "2026-11-29T08:14:57.671Z",
   "problems": [
     {
       "frontendId": "53",
@@ -163,7 +163,7 @@
           "filename": "0392-is-subsequence.py",
           "path": "0392-is-subsequence/0392-is-subsequence.py",
           "sha": "ba32d3d0932f9d3ae2604a43463d13c8fec1c0f9",
-          "lastSyncedAt": "2026-10-13T06:03:56.729Z"
+          "lastSyncedAt": "2026-11-29T08:14:57.671Z"
         }
       ]
     },
